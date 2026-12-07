@@ -12,18 +12,3 @@ draft: false
 ## Willkommen in unserem DSA-Dienstag-Wiki
 
 Eine Zusammenfassung für unsere Berliner Rollenspielrunde.
-
-## 📖 Kampagnen-Chronik
-[[was-bisher-geschah|📖 Was bisher geschah (Kampagnen-Chronik)]]
-
-## Navigation
-- [[laender|🗺️ Länder & Regionen]]
-- [[orte|📍 Orte]]
-- [[geschichte|📜 Geschichte & Glaube]]
-- [[personen|👤 Personen]]
-- [[strukturen|🤝 Strukturen & Organisationen]]
-- [[monster-und-gegner|🐺 Monster & Gegner]]
-- [[ereignisse|📖 Ereignisse & Abenteuer]]
-- [[gegenstaende|⚔️ Gegenstände]]
-- [[herbarium|🌿 Herbarium]]
-- [[hausregeln|⚖️ Hausregeln]]
