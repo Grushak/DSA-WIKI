@@ -1,0 +1,20 @@
+name: Content Guard
+
+on:
+  push:
+    branches: [main, v5]
+  pull_request:
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Keine Geheimnisse in content/
+        run: |
+          set -e
+          if grep -rIl '%%' content --include='*.md'; then echo "FEHLER: %%-Block in content/"; exit 1; fi
+          if grep -rIli 'sl-tresor' content; then echo "FEHLER: Verweis auf sl-tresor"; exit 1; fi
+          if grep -rIl '^draft: true' content --include='*.md'; then echo "FEHLER: draft: true in content/"; exit 1; fi
+          if grep -rIlE '^wiki:' content --include='*.md'; then echo "FEHLER: wiki-Feld in content/"; exit 1; fi
+          echo "OK"
