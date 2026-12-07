@@ -66,4 +66,4 @@ Peraine-Tempel
 
 
 <!-- nav:start -->
-**Gehört zu:** Kosch
+**Gehört zu:** [[kosch|Kosch]]
