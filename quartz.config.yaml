@@ -157,6 +157,8 @@ plugins:
     options:
       filterFn: |
         (node) => node.name !== "assets" && node.slugSegment !== "assets" && node.name !== "content"
+      sortFn: |
+        (a, b) => { const o = ["dere", "geschichte", "glaube", "personen", "organisationen", "gegenstaende", "monster", "magie", "regeln"]; const ia = o.indexOf(a.slugSegment), ib = o.indexOf(b.slugSegment); if (ia !== -1 || ib !== -1) return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib); if (a.isFolder !== b.isFolder) return a.isFolder ? -1 : 1; return a.displayName.localeCompare(b.displayName, undefined, { numeric: true, sensitivity: "base" }) }
     layout:
       position: left
       priority: 50
