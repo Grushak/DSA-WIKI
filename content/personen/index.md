@@ -23,8 +23,8 @@ Helden der Gruppe und Nichtspielercharaktere.
 - [[wassili-fluch|Wassili: Fluch!]]
 - [[wassili-hintergrund|Wassili: Hintergrund]]
 
-- [[personen/helden/index|Übersicht der Helden]]
+- [[helden|Helden der Gruppe]]
 
 ## 👥 Nichtspielercharaktere
 
-- [[personen/nsc/index|Alle Nichtspielercharaktere]]
+- [[nsc|Alle Nichtspielercharaktere]]

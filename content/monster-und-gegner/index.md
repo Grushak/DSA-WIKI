@@ -15,9 +15,3 @@ Bestiarium, Geister, Tiere, Goblins und andere Gegner.
 - [[geister-regeln|Geister-Regeln]]
 - [[wachhund-wolfi|Wachhund Wolfi]]
 - [[zwergensoeldner-gg|Zwergensöldner GG]]
-
----
-
-## Goblin-Trupp aus der Höhle
-
-- [[monster-und-gegner/goblin-trupp-aus-hoehle/index|Goblin-Trupp aus der Höhle]]

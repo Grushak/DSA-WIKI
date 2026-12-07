@@ -14,7 +14,7 @@ Städte, Dörfer, Viertel, Gebäude, Tempel und Gaststätten – gegliedert nach
 - [[alter-speicher|Alter Speicher]]
 - [[doerfer-im-bornland|Dörfer im Bornland]]
 - [[staedte-im-bornland|Städte im Bornland]]
-- [[versteck-der-thorwalertrommel|Das Versteck der Thorwalertrommel]]
+
 - [[vom-blitz-getroffene-esche|Vom Blitz getroffene Esche]]
 
 ## Ferdok

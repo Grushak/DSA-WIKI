@@ -42,7 +42,7 @@ Rücksichtslos, entschlossen und ein charismatischer Anführer, der Festum in di
 - **Position:** Ehemaliger Anführer der thorwalschen Besatzungsmacht (925–928 BF)
 - **Aufgaben:** *Historisch abgeschlossen.*
 - **Politische Stellung:** Symbolfigur für das Leid der Festumer Bürger durch thorwalsche Piraterie.
-- **Restliche Infos:** Seine grausame Hinrichtung (Häutung) und die anschließende Verarbeitung seiner Haut zu der [[zusammenfassung-thorwalertrommel|Thorwalertrommel]] machen ihn zum unfreiwilligen Mittelpunkt des aktuellen Konflikts in Festum.
+- **Restliche Infos:** Seine grausame Hinrichtung (Häutung) und die anschließende Verarbeitung seiner Haut zu der Thorwalertrommel machen ihn zum unfreiwilligen Mittelpunkt des aktuellen Konflikts in Festum.
 
 ## 2. Netzwerk & Beziehungen
 
