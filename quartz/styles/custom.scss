@@ -1,3 +1,30 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+// Datenblatt (Personen): alle Bilder gleich groß, damit die Seiten nicht springen
+body[data-slug^="personen/"] table:has(td:first-child img) {
+  table-layout: fixed;
+  width: 100%;
+  td:first-child,
+  th:first-child {
+    width: 300px;
+  }
+  td:first-child img {
+    width: 280px;
+    height: 380px;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+    margin: 0 auto 0.5rem auto;
+  }
+  td:nth-child(2) img {
+    height: 100px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+  }
+  td {
+    vertical-align: top;
+  }
+}
