@@ -31,7 +31,7 @@ Krit bei 19/20
 
 - **Wulzen:** Kannte den Geist aus einem Traum; folgt in Schwanengestalt Geweihter und Kräuterfrau; findet am Ort der Geistererscheinung einen alten Schlüssel.
 - **Festum:** Hilft Wratislaw Makartschick, übt Bogenschießen bei den Blauen Pfeilen (lernt Kunga kennen), trifft die Firungeweihte Falkja, besiegt im Spiegelkampf fast alle Ebenbilder des Alchimisten allein.
-
+- **Erinnert sich:** Der Umhang des schwarzen Ritters trug eine Lotusblüte.
 - **Idee:** Eine geschnitzte Schildkröte aus Eschenholz mit Ablativum, die sich wöchentlich selbst auflädt.
 
 ---

@@ -25,7 +25,7 @@ draft: false
 
 ## 3. Interaktionen & Erkenntnisse der Gruppe
 
-- **Wulzen (Dez. 2025–März 2026):** Analysiert die Esche (geistige und elementare Kraft im Wechsel), weist die gespeicherte Magie der Rüben nach (Heiltrank, Kulminatio), beschlagnahmt die abgesägte Esche im Namen der Weißen Gilde. Sein Dämonenmal reagiert auf Danjas Borbarad-Taler.
+- **Wulzen (Dez. 2025–März 2026):** Analysiert die Esche (geistige und elementare Kraft im Wechsel), weist die gespeicherte Magie der Rüben nach (Heiltrank, Kulminatio), beschlagnahmt die abgesägte Esche im Namen der Weißen Gilde. Sein Dämonenmal reagiert auf DanjasTaler.
 - **Vision:** Sieht einen Pfad zu einer verlassenen Mine mit fremdem Sand davor – vermutet nördlich von Festum.
 - **Festum:** Studiert in der Akademie (Kraftfokus, Kraftkontrolle, Schimmernder Schild, Magiekunde, Alchimie), meldet die dämonischen Münzen der Weißen Gilde, bindet den sechsgehörnten Dämon mit Psychostabilis, zerstört das Dämonenauge mit seinem Bannschwert, lädt zur Totenfeier des gefallenen Gardisten und sorgt für dessen Witwe und Sohn.
 - **Vor dem Rat:** Begründet mit der Spektabilität die magische Untersuchung der Trommel; Ehren-Duell mit Jegor Makoridtan im Tempel der Löwin.

@@ -26,7 +26,7 @@ draft: false
 
 ## 3. Interaktionen & Erkenntnisse der Gruppe
 
-- Schuf sich nach den Rübenkriegen, aber vor dem Atmaskot-Vorfall ein eigenes „bornisches Wappen“.
+- Schuf sich nach den Rübenkriegen, aber vor dem Atmaskot-Vorfall ein eigenes „bornisches Wappen“, das dem schwarzen Lotus sehr ähnelt, aber bunt ist.
 
 ---
 

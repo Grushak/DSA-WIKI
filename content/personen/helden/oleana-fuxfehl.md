@@ -26,7 +26,7 @@ draft: false
 ## 3. Interaktionen & Erkenntnisse der Gruppe
 
 - **Wulzen:** Überwacht den Gelehrten Pjerow, sammelt Informationen am Gut der Bojarin.
-- **Festum:** Sammelt Informationen über verschwundene junge Frauen, die Dornen; heuert Rasponew an (10 D Anzahlung); unterschreibt das Sicherheitsdokument der Garde für das Fest; wird beim Kampf gegen die Riesenamöbe verletzt.
+- **Festum:** Sammelt Informationen über verschwundene junge Frauen, die Dornen und den Schwarzen Lotus; heuert Rasponew an (10 D Anzahlung); unterschreibt das Sicherheitsdokument der Garde für das Fest; wird beim Kampf gegen die Riesenamöbe verletzt.
 - Stürzte beim Retten eines Hundes in den Matsch und trug danach Hesinde-Novizenkleidung.
 
 ---

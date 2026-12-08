@@ -33,7 +33,7 @@ draft: false
 
 * **[[elkwin-von-wulzen|Elkwin von Wulzen]]**: Ihr Großvater, den sie vertritt.
 * **[[pjerow-von-jellinske|Pjerow von Jellinske]]**: Ihr Erpresser.
-* **[[danja-ouvensen|Danja Ouvensen]]**: Die wahre Informantin Pjerows. **[[libussa-von-wulzen|Libussa von Wulzen]] weiß nichts von Danja als Verräterin!**
+
 * **[[buettel|Die Büttel]]**: Ihre treuen, groben Handlanger.
 
 ## 3. Interaktionen & Erkenntnisse der Gruppe
