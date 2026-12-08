@@ -158,7 +158,7 @@ plugins:
       filterFn: |
         (node) => node.name !== "assets" && node.slugSegment !== "assets" && node.name !== "content"
       sortFn: |
-        (a, b) => { const o = ["dere", "geschichte", "glaube", "personen", "organisationen", "gegenstaende", "monster", "magie", "regeln"]; const ia = o.indexOf(a.slugSegment), ib = o.indexOf(b.slugSegment); if (ia !== -1 || ib !== -1) return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib); if (a.isFolder !== b.isFolder) return a.isFolder ? -1 : 1; return a.displayName.localeCompare(b.displayName, undefined, { numeric: true, sensitivity: "base" }) }
+        (a, b) => { const o = ["dere", "geschichte", "glaube", "personen", "organisationen", "gegenstaende", "monster", "magie", "regeln"]; const ia = o.indexOf(a.slugSegment), ib = o.indexOf(b.slugSegment); if (ia !== -1 || ib !== -1) return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib); const k = ["adel", "geweihte-uebersicht", "magier", "haendler", "buerger", "krieger", "politiker", "unterwelt"]; const ka = k.indexOf(String(a.slugSegment).toLowerCase()), kb = k.indexOf(String(b.slugSegment).toLowerCase()); if (ka !== -1 || kb !== -1) return (ka === -1 ? 99 : ka) - (kb === -1 ? 99 : kb); if (a.isFolder !== b.isFolder) return a.isFolder ? -1 : 1; return a.displayName.localeCompare(b.displayName, undefined, { numeric: true, sensitivity: "base" }) }
     layout:
       position: left
       priority: 50
