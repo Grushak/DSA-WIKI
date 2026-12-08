@@ -42,11 +42,11 @@ Die Insel unterliegt einem extremen, binären Rhythmus. Sie ist ein reiner Zweck
 ### 📜 Systemische Regeln (Das Gesetz der Pfeffersäcke)
 1. **Das absolute Feuerverbot:** Wer auf der Speicherinsel eine offene Fackel, Pfeife oder Feuermagie entzündet, wird sofort brutal bestraft. Licht gibt es nachts nur durch streng kontrollierte, geschlossene Sturmlaternen.
 2. **Der Schießbefehl:** Wer sich nachts ohne Passierschein der höchsten Stufe auf der Insel aufhält, gilt als Saboteur. Die Wachen schießen ohne Warnung mit schweren Armbrüsten.
-3. **Private Jurisdiktion:** Die städtische Garde (Timpskis Leute) hat hier nichts zu sagen. Die Insel wird von den privaten Söldnern der Handelshäuser (primär Haus Stoerrebrandt) und dem Hafenmeisteramt dominiert.
+3. **Private Jurisdiktion:** Die städtische Garde ([[elkman-timpski|Timpskis]] Leute) hat hier nichts zu sagen. Die Insel wird von den privaten Söldnern der Handelshäuser (primär Haus Stoerrebrandt) und dem Hafenmeisteramt dominiert.
 
 ## Interaktionen & Erkenntnisse der Gruppe
 
-*Noch keine Beobachtungen der Gruppe festgehalten.*
+- 925 BF von Atmaskot besetzt. Gegenüber der Speicherinsel liegt ein Gang der Kanalisation, den die Helden erkundeten.
 
 ---
 

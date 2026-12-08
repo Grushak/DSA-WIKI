@@ -35,7 +35,7 @@ Diese Taverne existiert nicht nur als Kulisse, sondern erfüllt einen logischen 
 
 ## Interaktionen & Erkenntnisse der Gruppe
 
-*Noch keine Beobachtungen der Gruppe festgehalten.*
+- Jalani brachte den verletzten Wratislaw hierher, ging aber nicht hinein – als Nicht-Bornländerin käme sie vielleicht nicht heil heraus.
 
 ---
 

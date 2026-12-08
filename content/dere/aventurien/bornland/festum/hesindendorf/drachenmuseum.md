@@ -50,7 +50,7 @@ Im beheizten Hinterteil des Museums (gewärmt durch magische Steine der Alchimis
 
 ## Interaktionen & Erkenntnisse der Gruppe
 
-*Noch keine Beobachtungen der Gruppe festgehalten.*
+- Ein Drachenzahn wurde gestohlen und bei Xandros wiedergefunden (magisch und dämonisch berührt).
 
 ---
 

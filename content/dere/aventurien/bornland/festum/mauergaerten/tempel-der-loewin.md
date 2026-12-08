@@ -33,7 +33,7 @@ Das Gebäude ist ein massiver, befestigter Bau aus grauem Stein, der Wehrhaftigk
 
 ## Interaktionen & Erkenntnisse der Gruppe
 
-*Noch keine Beobachtungen der Gruppe festgehalten.*
+- Nach einem Ehren-Duell mit Wassili unterstützt der Vorsteher Jegor Makoridtan, Senne des Bornlandes, die Helden und lässt im Archiv nach dem Erwachen des Bornlandes, Dämonen, dem schwarzen Ritter und dem Theaterorden suchen.
 
 ---
 

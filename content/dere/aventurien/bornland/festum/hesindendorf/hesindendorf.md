@@ -37,12 +37,12 @@ draft: false
 - **Berufe:** Dozenten, Schreiber, Buchbinder, Instrumentenbauer, Antiquitätenhändler, Kuratoren und gut bezahlte Leibwächter für den Schutz seltener Artefakte.
 
 ## 🏛️ Besondere Orte & Infrastruktur
-- **Kategorie:** **Magie**; **Name / Ort:** [[halle-des-quecksilbers|Halle des Quecksilbers]]; **Funktion & Nutzen für die Helden:** Graumagische Akademie. Elementar-, Umwelt- und Objektmagie. Sehr hesindefromm. Perfekter Ort für Wassili.
+- **Kategorie:** **Magie**; **Name / Ort:** [[halle-des-quecksilbers|Halle des Quecksilbers]]; **Funktion & Nutzen für die Helden:** Graumagische Akademie. Elementar-, Umwelt- und Objektmagie. Sehr hesindefromm. Perfekter Ort für [[wassili-oljatow|Wassili]].
 - **Kategorie:** **Religion**; **Name / Ort:** Hesinde-Tempel des Wissens; **Funktion & Nutzen für die Helden:** Massiver Wissensspeicher. Hier ruhen die Gebeine der Heiligen Ancilla. Primärer Ort für historische Recherchen.
 - **Kategorie:** **Religion / Heilung**; **Name / Ort:** Therbûnitenspital; **Funktion & Nutzen für die Helden:** Elitäres Krankenhaus im Schlangenwald. Exzellent für schwerste Verletzungen, wenn das Grüne Kloster zu weit entfernt ist.
 - **Kategorie:** **Religion**; **Name / Ort:** Rahjas Tempel der Freude; **Funktion & Nutzen für die Helden:** Zentrum für Ästhetik und Rausch der Elite. Ideal für diskrete Informationsbeschaffung auf hohem Niveau.
-- **Kategorie:** **Forschung**; **Name / Ort:** Niederlassung des Roten Salamanders; **Funktion & Nutzen für die Helden:** Zentrum der festumer Alchemie. Hier kann Jalani seltene Kräuter identifizieren oder Spezial-Ausrüstung kaufen.
-- **Kategorie:** **Kultur**; **Name / Ort:** [[drachenmuseum|Drachenmuseum & Konzerthalle]]; **Funktion & Nutzen für die Helden:** Repräsentative Orte. Ideal, um hochrangige Persönlichkeiten (wie Jucho von Dallenthin) zu belauschen.
+- **Kategorie:** **Forschung**; **Name / Ort:** Niederlassung des Roten Salamanders; **Funktion & Nutzen für die Helden:** Zentrum der festumer Alchemie. Hier kann [[jalani|Jalani]] seltene Kräuter identifizieren oder Spezial-Ausrüstung kaufen.
+- **Kategorie:** **Kultur**; **Name / Ort:** [[drachenmuseum|Drachenmuseum & Konzerthalle]]; **Funktion & Nutzen für die Helden:** Repräsentative Orte. Ideal, um hochrangige Persönlichkeiten (wie [[jucho-von-dallenthin-und-persanzig|Jucho von Dallenthin]]) zu belauschen.
 - **Kategorie:** **Verwaltung**; **Name / Ort:** Konzil der Künste; **Funktion & Nutzen für die Helden:** Zentrum für Kultur und Architektur. Wertvoll, um an offizielle Baupläne städtischer Gebäude zu gelangen.
 - **Kategorie:** **Taverne**; **Name / Ort:** Die Tränen der Elfe; **Funktion & Nutzen für die Helden:** Gehobene Weinstube. Hier diskutieren Magister betrunken über Interna.
 - **Kategorie:** **Taverne**; **Name / Ort:** Der Norbardenkrug; **Funktion & Nutzen für die Helden:** Studentenkneipe mit Samowar-Tee. Gut für günstige, aber kluge Informanten.
@@ -60,6 +60,14 @@ draft: false
 
 ## 👥 Verbundene NSC
 
+- [[abul-khet-ibn-rashid|Abu’l-Khet ibn Rashid]]
+- [[magister-wippfluegler|Alwin K. Wippflügler]]
+- [[andrej-jennev|Andrej Jennev]]
+- [[daswadan-trantischekr|Daswadan Trantischek]]
+- [[linea-gaensekiel|Linea Gänsekiel]]
+- [[magister-xandros|Magister Xandros]]
+- [[olko-knaack|Olko Knaack]]
+- [[jaunava-dagoneff|Spektabilität Jaunava Dagoneff]]
 
 <!-- nav:start -->
 **Gehört zu:** [[festum|Festum]]

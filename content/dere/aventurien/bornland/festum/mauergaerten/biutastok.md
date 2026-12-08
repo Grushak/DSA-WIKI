@@ -40,7 +40,7 @@ draft: false
 
 ## Interaktionen & Erkenntnisse der Gruppe
 
-*Noch keine Beobachtungen der Gruppe festgehalten.*
+- Die Priesterin ist über und über mit Bienen bedeckt, ebenso die Wände. Wassili verließ den Tempel, Jalani sprach mit der Geweihten: Die Geschichte vom „Erwachen“ wiederholt sich.
 
 ---
 

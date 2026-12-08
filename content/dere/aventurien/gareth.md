@@ -66,6 +66,8 @@ Großes Kaiserturnier zu Gareth, Kaiser-Reto-Pokal (bis 1020 BF)
 
 ## 👥 Verbundene NSC
 
+- [[magister-alchemiae-thurband-von-gareth|Magister Alchemiae Thurband von Gareth, Inhaber des Labors "Feuer und Gold"]]
+- [[meister-praiodan-der-schweigsame|Meister Praiodan, der Schweigsame**, Magus der Grauen Stäbe zu Gareth]]
 
 <!-- nav:start -->
 **Gehört zu:** [[aventurien|Aventurien]]

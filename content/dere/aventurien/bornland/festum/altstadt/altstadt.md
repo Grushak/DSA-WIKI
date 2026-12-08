@@ -39,16 +39,16 @@ draft: false
 ## 🏛️ Besondere Orte & Infrastruktur
 Dieses Viertel bündelt die exekutive, legislative und internationale diplomatische Macht Festums.
 
-- **Kategorie:** **Exekutive**; **Name / Ort:** [[gardehauptquartier|Das Gardehauptquartier]]; **Funktion & Nutzen für die Helden:** Der Dreh- und Angelpunkt eures Heists. Hier sitzt Hauptmann Timpski, hier liegen die Beweise, hier ist die Asservatenkammer. Extrem stark gesichert.
+- **Kategorie:** **Exekutive**; **Name / Ort:** [[gardehauptquartier|Das Gardehauptquartier]]; **Funktion & Nutzen für die Helden:** Der Dreh- und Angelpunkt eures Heists. Hier sitzt Hauptmann [[elkman-timpski|Timpski]], hier liegen die Beweise, hier ist die Asservatenkammer. Extrem stark gesichert.
 - **Kategorie:** **Politik**; **Name / Ort:** Das historische Rathaus; **Funktion & Nutzen für die Helden:** Sitz des Stadtrates und des Bürgermeisters. Ein massiver Steinbau. Hier ließen sich hochrangige Verbündete diskret treffen.
 - **Kategorie:** **Politik**; **Name / Ort:** Haus des Adelsmarschalls; **Funktion & Nutzen für die Helden:** Das administrative Zentrum des bornländischen Adels. Hochgradig gesichert, voller politischer Geheimnisse.
 - **Kategorie:** **Diplomatie**; **Name / Ort:** Haus des Freibunds; **Funktion & Nutzen für die Helden:** Vertretung der freien bornländischen Städte. Ein Knotenpunkt für städteübergreifende politische Intrigen.
-- **Kategorie:** **Religion**; **Name / Ort:** Tempel des Neuen Lichts (Praios); **Funktion & Nutzen für die Helden:** Ein gewaltiger, sonnendurchfluteter Kuppelbau. Das Zentrum für Recht und Wahrheitsfindung. Illusionen oder Dämonenmale (Wassili) schlagen hier sofort Alarm.
+- **Kategorie:** **Religion**; **Name / Ort:** Tempel des Neuen Lichts (Praios); **Funktion & Nutzen für die Helden:** Ein gewaltiger, sonnendurchfluteter Kuppelbau. Das Zentrum für Recht und Wahrheitsfindung. Illusionen oder Dämonenmale ([[wassili-oljatow|Wassili]]) schlagen hier sofort Alarm.
 - **Kategorie:** **Religion**; **Name / Ort:** Wildganstempel der Travia; **Funktion & Nutzen für die Helden:** Ein Ort der absoluten Gastfreundschaft und Zuflucht, in dem das Vergießen von Blut das schwerste Verbrechen darstellt.
 - **Kategorie:** **Wirtschaft**; **Name / Ort:** Der Große Markt; **Funktion & Nutzen für die Helden:** Der zentrale Umschlagplatz für Repräsentationsgüter und das soziale Sehen-und-Gesehen-Werden der Elite.
 - **Kategorie:** **Wirtschaft**; **Name / Ort:** Internationale Kontore; **Funktion & Nutzen für die Helden:** Khunchom-Haus, Klande-Kontor, Grangorer Haus, Al'Anfa-Haus, Thalusa-Kontor. Diskrete, stark bewachte Handelshäuser. Perfekt für das Abfangen internationaler Schmuggelware.
 - **Kategorie:** **Wirtschaft**; **Name / Ort:** Haus der Bernsteinschneider; **Funktion & Nutzen für die Helden:** Das mächtige Zunfthaus. Hier lagert extrem wertvolles Material und Goldschmiedewerkzeug.
-- **Kategorie:** **Tavernen**; **Name / Ort:** Das Scharlachrote Haus & [[zum-bronnjaren-stolz|Bronnjaren-Stolz]]; **Funktion & Nutzen für die Helden:** Speiseort der Ratsherren (Intrigen belauschen) und Treffpunkt der radikalen Atmaskot-Patrioten (wo Jalani den verletzten Wratislaw abgeliefert hat).
+- **Kategorie:** **Tavernen**; **Name / Ort:** Das Scharlachrote Haus & [[zum-bronnjaren-stolz|Bronnjaren-Stolz]]; **Funktion & Nutzen für die Helden:** Speiseort der Ratsherren (Intrigen belauschen) und Treffpunkt der radikalen Atmaskot-Patrioten (wo [[jalani|Jalani]] den verletzten Wratislaw abgeliefert hat).
 
 ## Interaktionen & Erkenntnisse der Gruppe
 
@@ -60,6 +60,11 @@ Dieses Viertel bündelt die exekutive, legislative und internationale diplomatis
 
 ## 👥 Verbundene NSC
 
+- [[azilajid-graupinski|Azilajid Graupinski]]
+- [[berschin-walroder|Berschin Walroder]]
+- [[elkman-timpski|Master-Akte: Elkman Timpski (Hauptmann der Stadtgarde)]]
+- [[prishya-von-garlischgroetz|Prishya von Garlischgrötz]]
+- [[wratislaw-makartschick|Wratislaw Makartschick]]
 
 <!-- nav:start -->
 **Gehört zu:** [[festum|Festum]]

@@ -25,23 +25,24 @@ Einzig die Angst, dass ein Drache aus seinem Hort hinabsteigen und das friedlich
 ## Personen
 
 Adel/Verwaltung:
-Eberhelm Eicherich, Ausrufer
+[[growin-sohn-des-grobbosch-graf-von-ferdok|Growin Sohn des Grobbosch, Graf von Ferdok]]
+[[eberhelm-eicherich|Eberhelm Eicherich]], Ausrufer
 
 Geweihte/Religion:
-Birsel Birnbaum, Peraine-Geweihte
-Erzian von Eisenhuett, Praios-Geweihter
-Sephira Silberwerk, Händlerin und Phex-Geweihte
+[[birsel-birnbaum|Birsel Birnbaum]], Peraine-Geweihte
+[[erzian-von-eisenhuett|Erzian von Eisenhuett]], Praios-Geweihter
+[[sephira-silberwerk|Sephira Silberwerk]], Händlerin und Phex-Geweihte
 
 Militär/Stadtwache
-Janne, Ferdoker Gardistin
+[[janne|Janne]], Ferdoker Gardistin
 
 Händler/Handwerker
-Celissa, Krämerin
-Gandrasch Sohn des Bagosch, Schmied
-Pergrin, Wirt
+[[celissa|Celissa]], Krämerin
+[[gandrasch-sohn-des-bagosch|Gandrasch Sohn des Bagosch]], Schmied
+[[pergrin|Pergrin]], Wirt
 
 Bevölkerung
-Rotrud, eine Nordmärker Tagelöhnerin
+[[rotrud|Rotrud]], eine Nordmärker Tagelöhnerin
 
 ## Orte
 
@@ -64,6 +65,18 @@ Peraine-Tempel
 
 ## 👥 Verbundene NSC
 
+- [[braggasch-bierschlucker|Braggasch Bierschlucker]]
+- [[braumeister-worrwisch-grambax-sippe|Braumeister Worrwisch (Grambax-Sippe)]]
+- [[celissa|Celissa]]
+- [[eberhelm-eicherich|Eberhelm Eicherich]]
+- [[erzian-von-eisenhuett|Erzian von Eisenhuett]]
+- [[gandrasch-sohn-des-bagosch|Gandrasch Sohn des Bagosch]]
+- [[growin-sohn-des-grobbosch-graf-von-ferdok|Growin Sohn des Grobbosch, Graf von Ferdok]]
+- [[janne|Janne]]
+- [[pergrin|Pergrin]]
+- [[rotrud|Rotrud]]
+- [[sephira-silberwerk|Sephira Silberwerk]]
+- [[waldrada-urfanyn|Waldrada Urfanyn]]
 
 <!-- nav:start -->
 **Gehört zu:** [[kosch|Kosch]]

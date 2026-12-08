@@ -33,7 +33,7 @@ Eine aufwändig gestaltete, steinerne Brunnenanlage, deren Zentrum eine monument
 
 ## Interaktionen & Erkenntnisse der Gruppe
 
-*Noch keine Beobachtungen der Gruppe festgehalten.*
+- Unter dem Brunnen führt die Kanalisation über eine schmale Brücke, die – mit Vitriol mürbe gemacht – einstürzte. Jalani und Wassili wuschen sich danach am Brunnen.
 
 ---
 

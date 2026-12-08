@@ -15,7 +15,7 @@ draft: false
 > **Typ:** Ort
 > **Status:** Neu
 
-Der geschäftige Wirt Thalion hat Bänke und Tische auf dem Platz neben seinem Haus aufgestellt, ein großes Fenster dient als Tresen. Von dort bedient er die Gäste.
+Der geschäftige [[wirt-thalion|Wirt Thalion]] hat Bänke und Tische auf dem Platz neben seinem Haus aufgestellt, ein großes Fenster dient als Tresen. Von dort bedient er die Gäste.
 In den Sommermonden genießt die Taverne einen guten Ruf, in
 den Wintermonaten jedoch ist sie geschlossen – denn dann mag
 niemand mehr draußen sitzen.

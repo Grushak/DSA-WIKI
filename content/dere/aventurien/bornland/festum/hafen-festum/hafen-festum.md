@@ -57,6 +57,15 @@ draft: false
 
 ## 👥 Verbundene NSC
 
+- [[atmaskot-blutsaeufer|Atmaskot Blutsäufer]]
+- [[egi-hyrmifson|Egi Hyrmifson]]
+- [[fabius-ter-frauting|Fabius ter Frauting]]
+- [[gnorosch-fassbeisser|Gnorosch Fassbeißer]]
+- [[ilsi-ronderikdottir|Ilsi Ronderikdottir]]
+- [[rolif-askardson|Rolif Askardson]]
+- [[vigo-jannerloff|Vigo Jannerloff]]
+- [[warja-wolpjes|Warja Wolpjes]]
+- [[wulfrik-asgardson|Wulfrik Asgardson]]
 
 <!-- nav:start -->
 **Gehört zu:** [[festum|Festum]]

@@ -50,7 +50,7 @@ Das System der Neustadt ist auf Produktivität und bürgerliche Ordnung ausgeric
 ### 📜 Systemische Regeln (Das Gesetz der Zünfte)
 1. **Das Zunftmonopol:** Wer hier handwerklich arbeitet oder Dinge verkauft, ohne Mitglied der entsprechenden Gilde zu sein, wird wegen "Puscherei" sofort an die Garde verraten.
 2. **Die ehrbare Sperrstunde:** Nach Einbruch der Dunkelheit ruht die Arbeit. Wer hier nachts lärmt oder durch die Gassen schleicht, erregt sofort den Verdacht der aufmerksamen Nachbarn.
-3. **Die Garde-Patrouillen:** Im Gegensatz zum [[hafen-festum|Hafen]] oder [[goblinsumpf|Goblinsumpf]] ist Timpskis Garde hier sehr präsent, um die steuerzahlenden Bürger zu schützen. Die Wachen sind hier gut organisiert.
+3. **Die Garde-Patrouillen:** Im Gegensatz zum [[hafen-festum|Hafen]] oder [[goblinsumpf|Goblinsumpf]] ist [[elkman-timpski|Timpskis]] Garde hier sehr präsent, um die steuerzahlenden Bürger zu schützen. Die Wachen sind hier gut organisiert.
 
 ## Interaktionen & Erkenntnisse der Gruppe
 

@@ -32,7 +32,7 @@ draft: false
 
 ## 👥 Leben & Arbeiten
 Das Hauptquartier ist ein in sich geschlossenes, paramilitärisches System mit einer extrem steilen, aber oft korrupten Hierarchie.
-- **Der Kopf des Systems:** Hauptmann Timpski. Er ist der inoffizielle Anführer der "Festumer Patrioten". Seine Motivation ist die absolute (bornländische) Ordnung.
+- **Der Kopf des Systems:** Hauptmann [[elkman-timpski|Timpski]]. Er ist der inoffizielle Anführer der "Festumer Patrioten". Seine Motivation ist die absolute (bornländische) Ordnung.
 - **Demografie:** Mehrere Hundert Gardisten in Schichten. Darunter einfache Wachen, erfahrene Korporale, elitäre Ermittler und zivile Schreiber.
 - **Mentalität:** Autoritätshörig nach oben, tyrannisch nach unten. Das System ist hochgradig korrupt, funktioniert aber durch einen festen internen Kodex: Man verrät keine Kameraden.
 
@@ -52,7 +52,7 @@ Dachboden
 
 ## Interaktionen & Erkenntnisse der Gruppe
 
-*Noch keine Beobachtungen der Gruppe festgehalten.*
+- In der Asservatenkammer der Garnison wurde die Trommel in eine Transportkiste umgelagert; die Helden übernachteten davor. Im Archiv suchten sie nach dem Wappen der schwarzen Lilie.
 
 ---
 

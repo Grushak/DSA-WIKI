@@ -13,7 +13,11 @@ draft: false
 
 Weltgeschichte und Mythen – und unter Kampagne alles, was unsere Gruppe erlebt hat.
 
+- [[ruebenkrieg|Rübenkrieg]]
 
 ---
 
 <!-- nav:start -->
+## 🧭 Enthält
+- [[ruebenkrieg|📜 Rübenkrieg]]
+<!-- nav:end -->

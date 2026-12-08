@@ -20,15 +20,15 @@ draft: false
 
 ### 2. Dezember 2025 – Die Esche von Neu-Wulzen
 
-Die Gefährten untersuchten die alte Esche von Neu-Wulzen. Wassili spürte mit seiner magischen Analyse, wie aus den Wurzeln abwechselnd geistige und elementare Kraft pulsierte. Nachts, so hieß es, erscheine dort ein Geist. Und tatsächlich: Auf dem Rübenfest begegnete ihnen ein Toter – ein Mann, den Jalani schon aus einem Traum kannte, mit dem Zeichen der Peraine und einer Wunde auf der Brust. Vielleicht ein Gefallener aus den Rübenkriegen um 300 BF?
+Die Gefährten untersuchten die alte Esche von Neu-Wulzen. [[wassili-oljatow|Wassili]] spürte mit seiner magischen Analyse, wie aus den Wurzeln abwechselnd geistige und elementare Kraft pulsierte. Nachts, so hieß es, erscheine dort ein Geist. Und tatsächlich: Auf dem Rübenfest begegnete ihnen ein Toter – ein Mann, den [[jalani|Jalani]] schon aus einem Traum kannte, mit dem Zeichen der Peraine und einer Wunde auf der Brust. Vielleicht ein Gefallener aus den Rübenkriegen um 300 BF?
 
-Offen blieb, ob der Gelehrte im Dorf den Geist kannte. Jalani und die Geweihte Prähngunde beteten zu Peraine, während Oleana den Gelehrten bewachte, damit er sein Zimmer nicht verließ.
+Offen blieb, ob der Gelehrte im Dorf den Geist kannte. Jalani und die Geweihte [[praehngunde-aus-skorpsky|Prähngunde]] beteten zu Peraine, während [[oleana-fuxfehl|Oleana]] den Gelehrten bewachte, damit er sein Zimmer nicht verließ.
 
 ### 8. Dezember 2025 – Rüben voller Kraft
 
 Die Rüben des Dorfes, so die Vermutung, hatten magische Kraft gespeichert – und die Versuche bestätigten es: Aus ihnen ließ sich ein ungewöhnlich starker Heiltrank brauen, und ein *Kulminatio* brachte sie zur Explosion. Mit bloßer Gewalt dagegen geschah nichts.
 
-In der Nacht sägten drei Büttel im Auftrag der Bojarin die gespaltene Esche ab. Wassili beschlagnahmte den Baum daraufhin im Namen der Weißen Gilde, um ihn zu untersuchen. Zur Mittagszeit wollten die Gefährten zur Bojarin, doch ihr Garten war verschlossen. Während Oleana sich umhörte, kehrten Wassili und Jalani ins Dorf zurück und befragten Büttel und Diener nach Ungereimtheiten. Am Ende des Tages sprachen sie mit Danja Ouvensen, einer alten Kräuterfrau, die berichtete, die Bojarin komme nur mit Menschen aus, die ihr nicht widersprächen.
+In der Nacht sägten drei Büttel im Auftrag der Bojarin die gespaltene Esche ab. Wassili beschlagnahmte den Baum daraufhin im Namen der Weißen Gilde, um ihn zu untersuchen. Zur Mittagszeit wollten die Gefährten zur Bojarin, doch ihr Garten war verschlossen. Während Oleana sich umhörte, kehrten Wassili und Jalani ins Dorf zurück und befragten Büttel und Diener nach Ungereimtheiten. Am Ende des Tages sprachen sie mit [[danja-ouvensen|Danja Ouvensen]], einer alten Kräuterfrau, die berichtete, die Bojarin komme nur mit Menschen aus, die ihr nicht widersprächen.
 
 ### 16. Dezember 2025 – Borbarad-Taler
 
@@ -36,7 +36,7 @@ Bei der Kräuterfrau fanden die Gefährten Goldtaler aus Borbarads Zeiten – un
 
 ### 13. Januar 2026 – Das Urteil
 
-Die Gefährten wurden festgesetzt und bei der Bojarin Libussa untergebracht. Das Urteil lautete: Sie sollten im alten Kornspeicher einen Schrein der Peraine errichten; der Gelehrte wurde auf dem Gut festgehalten. Das Urteil der Götter sollte erst nach getaner Arbeit fallen. Die Kräuterfrau forderte ihre Borbarad-Münzen heftig zurück – es sei ihr Blutgeld, damit werde ihr Schweigen erkauft, und es helfe gegen das Vergessen.
+Die Gefährten wurden festgesetzt und bei der Bojarin [[libussa-von-wulzen|Libussa]] untergebracht. Das Urteil lautete: Sie sollten im alten Kornspeicher einen Schrein der Peraine errichten; der Gelehrte wurde auf dem Gut festgehalten. Das Urteil der Götter sollte erst nach getaner Arbeit fallen. Die Kräuterfrau forderte ihre Borbarad-Münzen heftig zurück – es sei ihr Blutgeld, damit werde ihr Schweigen erkauft, und es helfe gegen das Vergessen.
 
 Der gefallene Perainegeweihte aus den Rübenkriegen wurde standesgemäß bestattet und der neue Schrein der Göttin geweiht. Da fand der alte Geist seinen Frieden. Zum Abschied wies er ihnen den Weg: nach Alt-Wulzen, zum Tempel der Schlange, zu seinen Perainebrüdern, wo unter dem Schrein eine Kladde liege. Darin stehe, wie das Bornland heilen könne. Dort, wo der Geist erschienen war, fand Jalani einen alten Schlüssel und nahm ihn als Zeichen an sich. Der Abend endete vor dem Gespräch mit der Bojarin, die mit ihnen speisen wollte.
 
@@ -48,13 +48,13 @@ Zwei Gedanken ließen sie nicht los: Lag unter dem Trollkopf, dem Felsen mit der
 
 ### 17. Februar 2026 – Pjerows Ende
 
-Als die Gefährten aus dem verlassenen Tempel zurückkehrten, erwartete sie eine Nachricht der Bojarin: Der Gelehrte Pjerow war entkommen, mit einer Kutsche voller Rüben. Nach einer wilden Verfolgungsjagd stellten sie ihn. Er wollte einen Feuerball auf sie schleudern – doch die Kraft der Rüben verstärkte den Zauber, und er sprengte sich selbst in die Luft. Zurück blieben seine Leiche und ein paar Habseligkeiten: ein Siegelring mit einem Kor-ähnlichen Symbol und ein Papierfetzen mit Text. Ein ähnliches Zeichen trug der Tote im Nacken.
+Als die Gefährten aus dem verlassenen Tempel zurückkehrten, erwartete sie eine Nachricht der Bojarin: Der Gelehrte [[pjerow-von-jellinske|Pjerow]] war entkommen, mit einer Kutsche voller Rüben. Nach einer wilden Verfolgungsjagd stellten sie ihn. Er wollte einen Feuerball auf sie schleudern – doch die Kraft der Rüben verstärkte den Zauber, und er sprengte sich selbst in die Luft. Zurück blieben seine Leiche und ein paar Habseligkeiten: ein Siegelring mit einem Kor-ähnlichen Symbol und ein Papierfetzen mit Text. Ein ähnliches Zeichen trug der Tote im Nacken.
 
 Neue Fragen standen im Raum: Was lag unter der Esche am Trollfelsen? Und was hatte es in Festum mit einem Bund, den Gegnern der Hesinde im Bornland und einem geheimen Ritterorden des Kor auf sich?
 
 ### 24. Februar 2026 – Was als Nächstes kommt
 
-Für die nächsten Tage war viel geplant: am Abend die Fortsetzung des unterbrochenen Rübenfestes, danach ein Gespräch mit dem alten Junker Elkwin samt Beichte, und am Tag darauf die Grabung unter der Esche am Trollkopf.
+Für die nächsten Tage war viel geplant: am Abend die Fortsetzung des unterbrochenen Rübenfestes, danach ein Gespräch mit dem alten Junker [[elkwin-von-wulzen|Elkwin]] samt Beichte, und am Tag darauf die Grabung unter der Esche am Trollkopf.
 
 ### 3. März 2026 – Der Trollfelsen
 
@@ -66,45 +66,45 @@ Die Gefährten entschieden sich, den Trollkopf wieder zu vergraben. In die alte,
 
 ### 10. März 2026 – Ankunft in Festum
 
-In Festum lernten die Gefährten Jaunava Dagoneff kennen, die Spektabilität der [[halle-des-quecksilbers|Halle des Quecksilbers]], dazu Hauptmann Elkman Timpski, den Verantwortlichen für den Festumzug, und zwei begeisterte Anhänger des Umzugs: Magister Wippflügler und Adeptus Olko Knaack. In der Akademie wollten sie Karten der Höhlen im Norden suchen, um die Höhle aus Wassilis Traum zu finden, Berichte über das Erwachen des Bornlandes lesen, mehr über den Theaterorden erfahren und den Kraftlinien zwischen Vallusa, dem Trollkopf und Festum nachgehen.
+In Festum lernten die Gefährten [[jaunava-dagoneff|Jaunava Dagoneff]] kennen, die Spektabilität der [[halle-des-quecksilbers|Halle des Quecksilbers]], dazu Hauptmann [[elkman-timpski|Elkman Timpski]], den Verantwortlichen für den Festumzug, und zwei begeisterte Anhänger des Umzugs: [[magister-wippfluegler|Magister Wippflügler]] und [[olko-knaack|Adeptus Olko Knaack]]. In der Akademie wollten sie Karten der Höhlen im Norden suchen, um die Höhle aus Wassilis Traum zu finden, Berichte über das Erwachen des Bornlandes lesen, mehr über den Theaterorden erfahren und den Kraftlinien zwischen Vallusa, dem Trollkopf und Festum nachgehen.
 
 ### 17. März 2026 – Vier Tage vor dem Fest
 
 Noch vier Tage bis zum Fest. Wassili verbrachte die ganze Zeit in der Akademie und studierte Kraftfokus, Kraftkontrolle, den Schimmernden Schild, Magiekunde und Alchimie. Jalani lernte Gassenwissen, übte Bogenschießen und half einem Verletzten. Oleana sammelte Nachrichten über verschwundene junge Frauen, über die Organisation „die Dornen“ und über den „Schwarzen Lotus“.
 
-Der Verletzte war Wratislaw Makartschick, ein Bornländer, den man in einer Hafengasse zusammengeschlagen hatte. Er klagte über „all diese Fremden“: Norbarden zögen einem das Geld aus der Tasche, Thorwaler söffen und benähmen sich wie Tiere, und die Goblins stänken. Jalani brachte ihn zur Taverne [[zum-bronnjaren-stolz|„Zum Bronnjarenstolz“]] im Adelsviertel, ging aber nicht hinein – als Nicht-Bornländerin, meinte er, käme sie dort vielleicht nicht heil heraus. Am nächsten Tag übte sie bei den Blauen Pfeilen und lernte dort die Goblin-Anwärterin Kunga kennen.
+Der Verletzte war [[wratislaw-makartschick|Wratislaw Makartschick]], ein Bornländer, den man in einer Hafengasse zusammengeschlagen hatte. Er klagte über „all diese Fremden“: Norbarden zögen einem das Geld aus der Tasche, Thorwaler söffen und benähmen sich wie Tiere, und die Goblins stänken. Jalani brachte ihn zur Taverne [[zum-bronnjaren-stolz|„Zum Bronnjarenstolz“]] im Adelsviertel, ging aber nicht hinein – als Nicht-Bornländerin, meinte er, käme sie dort vielleicht nicht heil heraus. Am nächsten Tag übte sie bei den Blauen Pfeilen und lernte dort die Goblin-Anwärterin Kunga kennen.
 
 ### 24. März 2026 – Dämonische Münzen
 
-In der Akademie fanden sich Münzen, die auf dämonische Weise hergestellt worden waren. Sie wurden untersucht, ein Bericht ging an die Weiße Gilde, und die Sache sollte im Auge behalten werden. Die Gefährten lernten Magister Wippflügler und seinen Schüler kennen und beschlossen, nicht am Umzug teilzunehmen – wohl aber am Gebet an Praios zu seinem Ende. Am Abend folgten sie mit einem Gastgeschenk einer Einladung des früheren Adelsmarschalls und sprachen mit ihm über die Lage in der Stadt.
+In der Akademie fanden sich Münzen, die auf dämonische Weise hergestellt worden waren. Sie wurden untersucht, ein Bericht ging an die Weiße Gilde, und die Sache sollte im Auge behalten werden. Die Gefährten lernten Magister Wippflügler und seinen Schüler kennen und beschlossen, nicht am Umzug teilzunehmen – wohl aber am Gebet an Praios zu seinem Ende. Am Abend folgten sie mit einem Gastgeschenk einer Einladung des [[jucho-von-dallenthin-und-persanzig|früheren Adelsmarschalls]] und sprachen mit ihm über die Lage in der Stadt.
 
 ### 31. März 2026 – Ilsi und der verschwundene Goblin
 
-Am Hafen tranken die Gefährten mit Wulfrik Asgardson, Rolif Askardson und Egi Hyrmifson von der Otta „Wellenschmeichler“. Seit vier Tagen fehlte ihre Kameradin Ilsi Ronderikdottir, die viel mit Magiern zu schaffen hatte. Ein bettelnder Veteran hatte sie mit einem „Magier“ gesehen: blaugraue Kleidung, Schürze, schütterer Bart und Kappe. In der Akademie hieß es, das klinge eher nach den Alchimisten des Roten Salamanders. Dort vertröstete sie Andrej Jennev auf den nächsten Nachmittag, wenn Daswadan Trantischek aus der Gilde zu sprechen sei.
+Am Hafen tranken die Gefährten mit [[wulfrik-asgardson|Wulfrik Asgardson]], [[rolif-askardson|Rolif Askardson]] und [[egi-hyrmifson|Egi Hyrmifson]] von der Otta „Wellenschmeichler“. Seit vier Tagen fehlte ihre Kameradin [[ilsi-ronderikdottir|Ilsi Ronderikdottir]], die viel mit Magiern zu schaffen hatte. Ein bettelnder Veteran hatte sie mit einem „Magier“ gesehen: blaugraue Kleidung, Schürze, schütterer Bart und Kappe. In der Akademie hieß es, das klinge eher nach den Alchimisten des Roten Salamanders. Dort vertröstete sie [[andrej-jennev|Andrej Jennev]] auf den nächsten Nachmittag, wenn [[daswadan-trantischekr|Daswadan Trantischek]] aus der Gilde zu sprechen sei.
 
 Zurück in der Akademie erzählte Jääni von einem Goblin, der im südlichen [[goblinsumpf|Sulak]] verschwunden war, nachdem er mit einem Freund braune Schlacke gefunden hatte – Reste einer Metallschmelze. Eine große, schlaksige Gestalt im dunklen Mantel hatte die beiden überrascht. Jääni vermittelte ein Treffen mit der Schamanin. Der dämonische Goldbarren war übrigens drei Tage zuvor gefunden worden.
 
 ### 14. April 2026 – Matkariba
 
-Magister Wippflügler verriet Einzelheiten zum Atmaskot-Fest: Verbrannt würden nicht nur Thorwaler-Puppen, sondern auch Puppen anderer Minderheiten, und die Trommel des Festes sei mit der Haut des Atmaskot Blutsäufer bespannt. Im Sulak empfing Garok, der Leibwächter, Oleana und Jalani und führte sie zur Schamanin Matkariba. Sie würde das Fest bei sich erlauben, wenn die Gefährten das Verschwinden des Goblins Aragar aufklärten. Als sie Goblinknochen in einer dämonischen Brühe brodeln fanden, gab Matkariba ihr Einverständnis. Wassili sollte das Gebräu noch untersuchen.
+Magister Wippflügler verriet Einzelheiten zum Atmaskot-Fest: Verbrannt würden nicht nur Thorwaler-Puppen, sondern auch Puppen anderer Minderheiten, und die Trommel des Festes sei mit der Haut des [[atmaskot-blutsaeufer|Atmaskot Blutsäufer]] bespannt. Im Sulak empfing [[garok|Garok]], der Leibwächter, Oleana und Jalani und führte sie zur Schamanin [[mantka-riiba|Matkariba]]. Sie würde das Fest bei sich erlauben, wenn die Gefährten das Verschwinden des Goblins Aragar aufklärten. Als sie Goblinknochen in einer dämonischen Brühe brodeln fanden, gab Matkariba ihr Einverständnis. Wassili sollte das Gebräu noch untersuchen.
 
 ### 21. April 2026 – Vitriol und die Kirchen
 
 Was den Goblin zersetzt hatte, war Vitriol – benannt nach Viridor, teuer, vor allem in Brabak und Gratenfels hergestellt, und es zerfrisst fast alles. Die graue Schlacke wurde mit schwacher Säure zu einer klebrigen, blubbernden, funkensprühenden Masse.
 
-Dann besuchten die Gefährten die Kirchen. Die Praioten sahen im Fest eine willkommene Gelegenheit, von Recht und Ordnung zu predigen. Im Hesindetempel unter der Hochgeweihten Linea Gänsekiel schätzte man, dass das Fest die Geschichte Festums bewahre, sah die ausgeschmückte Gewalt aber mit Sorge. Die Phexkirche fand, das Fest lasse „Münzen wandern“, solange keine Gewalt im Spiel sei, und half beim Vervielfältigen und Verteilen der Flugblätter. Ein gefalteter Zettel kündigte an: Okil Kawaszek und Huldia Guhla würden auftauchen.
+Dann besuchten die Gefährten die Kirchen. Die Praioten sahen im Fest eine willkommene Gelegenheit, von Recht und Ordnung zu predigen. Im Hesindetempel unter der Hochgeweihten [[linea-gaensekiel|Linea Gänsekiel]] schätzte man, dass das Fest die Geschichte Festums bewahre, sah die ausgeschmückte Gewalt aber mit Sorge. Die Phexkirche fand, das Fest lasse „Münzen wandern“, solange keine Gewalt im Spiel sei, und half beim Vervielfältigen und Verteilen der Flugblätter. Ein gefalteter Zettel kündigte an: [[okil-kawaszek|Okil Kawaszek]] und [[huldia-guhla|Huldia Guhla]] würden auftauchen.
 
-In den Büchern fanden sie Atmaskots Piratenmannschaft: den Thorwaler Atmaskot selbst, den beißenden Goblin Borzi Rossbutt, den haarigen Hünen Aki Palnotokison, der ein Werwolf gewesen sein soll, die Norbardin und Diebin Govilia Balschinski und den grün bemalten Giftmischer Robanjin Gaikadi. Dazu die Geschichte des Theaterordens: von Lutisana von Kullbach, der ersten Marschallin, über die Gründung Festums 189 BF, Jadvige von Hummergarben und die Rübenkriege 274 BF bis zur letzten Niederlage am Drachenspalt 337 BF, als sieben Schiffe des Ordens gen Riesland in See stachen. Die Silberne Horde, so hieß es, waren Gesandte und Geweihte des Namenlosen. Rondragabund von Riedemer soll die Schwerter des Nordens verborgen haben, Leuchtfurten fiel durch Verrat und wurde geschleift, und 588 BF wurde in Arivor der Orden der heiligen Ardare gegründet. Korschreine, so lasen sie, sind blutig, gnadenlos und zweckdienlich; sein Zeichen ist der schwarze Panther. Wassili fand zudem einen Reisebericht aus den Rübenkriegen, der von „sehr zornigen“ Armeen und Feldherren sprach.
+In den Büchern fanden sie Atmaskots Piratenmannschaft: den Thorwaler Atmaskot selbst, den beißenden Goblin Borzi Rossbutt, den haarigen Hünen Aki Palnotokison, der ein Werwolf gewesen sein soll, die Norbardin und Diebin Govilia Balschinski und den grün bemalten Giftmischer Robanjin Gaikadi. Dazu die Geschichte des Theaterordens: von der Gründung Festums 189 BF über, [[jadvige-von-hummergarben|Jadvige von Hummergarben]] und die Rübenkriege 274 BF bis zur letzten Niederlage am Drachenspalt 337 BF, als sieben Schiffe des Ordens gen Riesland in See stachen. Die Silberne Horde, so hieß es, waren Gesandte und Geweihte des Namenlosen. Rondragabund von Riedemer soll die Schwerter des Nordens verborgen haben, Leuchtfurten fiel durch Verrat und wurde geschleift, und 588 BF wurde in Arivor der Orden der heiligen Ardare gegründet. Korschreine, so lasen sie, sind blutig, gnadenlos und zweckdienlich; sein Zeichen ist der schwarze Panther. Wassili fand zudem einen Reisebericht aus den Rübenkriegen, der von „sehr zornigen“ Armeen und Feldherren sprach.
 
 ### 28. April 2026 – Die Bücher des Alchimisten
 
 Die Gefährten lasen in den Aufzeichnungen eines Alchimisten, der Ingerimms Gesetze als Ketten verfluchte. Er hatte einen Diener des Feuers beschworen und in seinen Schmelzofen gezwungen, doch alles zerschmolz zu giftigem Schwefel. Nun suchte er einen Anker, „alt und unnachgiebig wie die Welt“: Drachengebein aus dem [[drachenmuseum|Museum]] – und reine, vitale Essenz als Kitt. „Koste es, was es wolle!“
 
-Der gesuchte Mann mit dem schütteren Bart, so erfuhren sie, war Magister Xandros, ein gildenloser Magier, der der Goldmacherei verfallen war.
+Der gesuchte Mann mit dem schütteren Bart, so erfuhren sie, war [[magister-xandros|Magister Xandros]], ein gildenloser Magier, der der Goldmacherei verfallen war.
 
 ### 12. Mai 2026 – Zwei Tage vor dem Fest
 
-Noch etwa 35 Stunden bis zum Fest. Oleana und Jalani luden die Norbarden ein und verteilten Flugblätter; die Norbarden warben weitere kleine Händler. Die Blauen Pfeile machten mit, die Tempel von Hesinde, Phex und Firun unterstützten das Fest, und aus der Akademie kamen Magier und andere, etwa der traviageweihte Koch. Oleana stürzte beim Retten eines Hundes in den Matsch und trug, bis ihre Kleider gereinigt waren, das Gewand einer Hesinde-Novizin. Jalani folgte dem Ruf eines Kauzes zu einer Toreinfahrt und traf dort Falkja, eine Firungeweihte.
+Noch etwa 35 Stunden bis zum Fest. Oleana und Jalani luden die Norbarden ein und verteilten Flugblätter; die Norbarden warben weitere kleine Händler. Die Blauen Pfeile machten mit, die Tempel von Hesinde, Phex und Firun unterstützten das Fest, und aus der Akademie kamen Magier und andere, etwa der traviageweihte Koch. Oleana stürzte beim Retten eines Hundes in den Matsch und trug, bis ihre Kleider gereinigt waren, das Gewand einer Hesinde-Novizin. Jalani folgte dem Ruf eines Kauzes zu einer Toreinfahrt und traf dort [[falkja-vom-stamm-der-ferturi-und-tamperens-sippe|Falkja]], eine Firungeweihte.
 
 Die Phexkirche bat um Hilfe: In den Tunneln unter Festum gehe eine Erscheinung um. Und das Gold war ohne Zweifel dämonisch – lange rote Haare waren darin verarbeitet, vermutlich die der vermissten Ilsi. Gegen den Gestank auf dem Fest sollte entweder ein Wind helfen – etwa der Thorwaler Magier Rongold aus dem Hafen, „Hagelschlag und Sturmgebrüll“, oder die Goblinschamanin – oder ein angenehmer Duft, den vielleicht Dekanin Geria Bolscheff aus der Akademie beisteuern konnte. Für die Sicherheit kamen Rasponew und seine Jungs in Frage, wohl im Hafen anzutreffen.
 
@@ -126,7 +126,7 @@ Beim Frühstück stellten die Magier ihre Ideen für bessere Luft vor. Gewonnen 
 
 ### 23. Juni 2026 – Das Fest beginnt
 
-Das Fest begann: Die Brandwachen waren eingeteilt, Wachen gingen Streife, auf der Bühne wurde gesungen und getanzt. Beim Suppenwettbewerb gewannen alle Köche, beim Schweinerennen traten sieben Goblins und ein Thorwaler an – es siegte der Champion. Händler boten Waren, Getränke und Essen. Der bekannte Sänger Hannik von Hundehufen, Dichter patriotischer bornischer Lieder, war ebenfalls da. Timpski schickte den Gefährten als „Geschenk“ einige Leute, die er auf seinem eigenen Fest nicht haben wollte; Oleana gab ihnen und ihren Wachen etwas zu tun, damit das Fest nicht darunter litt.
+Das Fest begann: Die Brandwachen waren eingeteilt, Wachen gingen Streife, auf der Bühne wurde gesungen und getanzt. Beim Suppenwettbewerb gewannen alle Köche, beim Schweinerennen traten sieben Goblins und ein Thorwaler an – es siegte der Champion. Händler boten Waren, Getränke und Essen. Der bekannte Sänger [[hannik-von-hundehufen|Hannik von Hundehufen]], Dichter patriotischer bornischer Lieder, war ebenfalls da. Timpski schickte den Gefährten als „Geschenk“ einige Leute, die er auf seinem eigenen Fest nicht haben wollte; Oleana gab ihnen und ihren Wachen etwas zu tun, damit das Fest nicht darunter litt.
 
 ### 7. Juli 2026 – Friede im Sulak
 
@@ -184,7 +184,7 @@ Die Gefährten planten die Reise in die Rote Sichel, wollten Kämpfer und einen 
 
 ### 3. Dezember 2026 – Die Nacht vor dem Transport
 
-Den Gefährten wurde eine Rondra-Knappin zugeteilt: Leudara Argentalis von Firunen. „Feuchter Lehmboden in Geertjas Hütte“ – ein Hinweis auf ihre Vergangenheit? Die Anhörung im Inneren Rat war erfolgreich: Im Morgengrauen sollte die Trommel in die Magierakademie gebracht werden. Am Abend sahen die Gefährten zu, wie sie in eine Transportkiste umgelagert wurde; den Schlüssel verwahrte Timpski. Sie übernachteten im Raum vor der Asservatenkammer. Alle schliefen – bis auf zwei Wachen und Jalani.
+Den Gefährten wurde eine Rondra-Knappin zugeteilt: [[leudara-von-firunen|Leudara Argentalis von Firunen]]. „Feuchter Lehmboden in Geertjas Hütte“ – ein Hinweis auf ihre Vergangenheit? Die Anhörung im Inneren Rat war erfolgreich: Im Morgengrauen sollte die Trommel in die Magierakademie gebracht werden. Am Abend sahen die Gefährten zu, wie sie in eine Transportkiste umgelagert wurde; den Schlüssel verwahrte Timpski. Sie übernachteten im Raum vor der Asservatenkammer. Alle schliefen – bis auf zwei Wachen und Jalani.
 
 ## Interaktionen & Erkenntnisse der Gruppe
 

@@ -27,7 +27,7 @@ Ein repräsentativer, herrschaftlicher Bau, der architektonisch Macht, Tradition
 ## Funktion & Relevanz
 *   **Politischer Verwaltungssitz:** Hier laufen die Fäden der bornländischen Adelsversammlung zusammen.
 *   **Diplomatische Repräsentation:** Empfang von hochrangigen Adligen, Bronnjaren und offiziellen Diplomaten.
-*   **Residenz:** Amtssitz von Jucho von Dallenthin.
+*   **Residenz:** Amtssitz von [[jucho-von-dallenthin-und-persanzig|Jucho von Dallenthin]].
 
 ## Interaktionen & Erkenntnisse der Gruppe
 

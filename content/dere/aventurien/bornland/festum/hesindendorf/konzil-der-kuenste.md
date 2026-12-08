@@ -58,8 +58,8 @@ _(Hinweis: Manchmal wird in fehlerhaften Text-Auszügen eine Bibliothek mit „K
 Das Konzil der Künste ist die zentrale Instanz zur Förderung und Verwaltung des kulturellen Lebens in [[festum|Festum]]. Es bildet das Bindeglied zwischen den Kunstschaffenden der Stadt und den Auftraggebern aus Adel und wohlhabendem Bürgertum. Das Konzil setzt sich für die Anerkennung neuer, avantgardistischer Strömungen ein, auch wenn diese traditionelle Grenzen überschreiten.
 
 ## Bekannte Mitglieder & Struktur
-- **Anführer / Kopf:** Reijkad Stellmacher
-- **Wichtige Agenten:** Hannik von Hundehufen (als assoziierter Barde/Komponist)
+- **Anführer / Kopf:** [[reijkad-stellmacher|Reijkad Stellmacher]]
+- **Wichtige Agenten:** [[hannik-von-hundehufen|Hannik von Hundehufen]] (als assoziierter Barde/Komponist)
 - **Operationsbasis:** Konzilshaus in der [[altstadt|Altstadt]] von [[festum|Festum]].
 
 ## Einfluss & Ressourcen

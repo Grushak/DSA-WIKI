@@ -38,7 +38,7 @@ Der Tempel ist eigentlich eine riesige Bibliothek und ein massiver Wissensspeich
 - **Wissen & Hort der Schriften:** Eine der größten Bibliotheken des Nordens und der primäre Ort für historische Recherchen. Sie ist in Sektionen unterteilt:
   - *Bornländische Historie:* Chroniken der Adelsfamilien, Aufzeichnungen über die Theaterritter und Karten des Landes.
   - *Alchimistische Archive:* Theoretische Abhandlungen (viele davon als Leihgaben der [[halle-des-quecksilbers|halle-des-quecksilbers]]).
-  - *Drakologische Sammlung:* Katalogisierung alter Mythen der Nivesen und Norbarden. Hier arbeitet magister-vagor oft eng mit den Geweihten zusammen.
+  - *Drakologische Sammlung:* Katalogisierung alter Mythen der Nivesen und Norbarden. Hier arbeitet [[magister-vagor|magister-vagor]] oft eng mit den Geweihten zusammen.
 - **Vermittlung:** Ort diplomatischer Konsultationen zwischen den gierigen Handelsfürsten und den stolzen Magiern.
 - **Wichtige Personen vor Ort:**
   - **Linea Gänsekiel:** Hochgeweihte und Bibliothekarin, leitet Tempel und Bibliothek (Kampagnen-Fokus).
@@ -49,11 +49,11 @@ Der Tempel ist eigentlich eine riesige Bibliothek und ein massiver Wissensspeich
 ## Weitere Fassung (aus 01welt)
 
 Ein massiver Wissensspeicher. 
-Hier ruhen die Gebeine der Heilige Ancilla. _Primärer Ort für historische Recherchen._
+Hier ruhen die Gebeine der [[heilige-ancilla|Heilige Ancilla]]. _Primärer Ort für historische Recherchen._
 
-Hochgeweihte im Tempel: Linea Gänsekiel
+Hochgeweihte im Tempel: [[linea-gaensekiel|Linea Gänsekiel]]
 
-Novizen im Diskussionskreis: Mikola, Bruscha, Jelena
+Novizen im Diskussionskreis: Mikola, [[bruutsch|Bruscha]], [[jelena|Jelena]]
 
 Die bibliothekarin ist die Hochgeweite im Tempel.
 

@@ -38,11 +38,11 @@ Die _Academia Magica Transformatorica Festumiensis_ ist eine bodenständige, gut
 - **Ausrichtung:** Elementar, Objekt, Umwelt (mit Fokus auf Alchimie und Verwandlung).
 - **Lage:** Festum, im Stadtteil **Hesindendorf** (nicht Neu-Jergan), direkt im Schatten von Hesindes Tempel des Wissens. Zur Akademie gehören außerdem die berühmten **Zinnober-Laboratorien**.
 - **Gründung:** 311 BF durch Erzmagier Mandricon.
-- **Leitung (Spektabilität):** Spektabilität Jaunava Dagoneff. Sie übernahm das Amt 1025 BF vom legendären _Rakorium Muntagonus_. _(Hinweis: Salpikon Sosostris leitet stattdessen das Institut in Kuslik!)_
+- **Leitung (Spektabilität):** [[jaunava-dagoneff|Spektabilität Jaunava Dagoneff]]. Sie übernahm das Amt 1025 BF vom legendären _Rakorium Muntagonus_. _(Hinweis: Salpikon Sosostris leitet stattdessen das Institut in Kuslik!)_
 
 ## Interaktionen & Erkenntnisse der Gruppe
 
-*Noch keine Beobachtungen der Gruppe festgehalten.*
+- Dort fanden sich dämonisch hergestellte Münzen; Wassili studiert und lehrt hier. Die Trommel soll hier untersucht werden.
 
 ---
 

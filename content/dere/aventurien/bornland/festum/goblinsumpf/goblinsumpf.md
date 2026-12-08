@@ -37,7 +37,7 @@ Die Festumer Rotpelze leben zwar materiell in Armut, besitzen aber eine hochgrad
 ## 🏛️ Besondere Orte & Infrastruktur
 Klassische menschliche Infrastruktur fehlt. Gebäude sind rein zweckmäßig oder animistisch geprägt.
 
-- **Kategorie:** **Machtzentrum**; **Name / Ort:** Haus der Erdpelze / Mantka Riibas Hütte; **Funktion & Nutzen für die Helden:** Politisches und spirituelles Zentrum. Geschützt durch Flüche und abgerichtete Wildschweine. Primärer Knotenpunkt für hochrangige Geheimnisse.
+- **Kategorie:** **Machtzentrum**; **Name / Ort:** Haus der Erdpelze / [[mantka-riiba|Mantka Riibas Hütte]]; **Funktion & Nutzen für die Helden:** Politisches und spirituelles Zentrum. Geschützt durch Flüche und abgerichtete Wildschweine. Primärer Knotenpunkt für hochrangige Geheimnisse.
 - **Kategorie:** **Taverne / Neutraler Boden**; **Name / Ort:** Der Blaue Kasten; **Funktion & Nutzen für die Helden:** Berüchtigte Absteige am Rand des Sumpfes. Treffpunkt von Goblins, Norbarden und Söldnern. Ideal für Geschäfte mit der Unterwelt.
 - **Kategorie:** **Taverne / Versteck**; **Name / Ort:** Die Sumpfkratze; **Funktion & Nutzen für die Helden:** Auf Pfählen errichtete Goblin-Kneipe tief im Sumpf mit niedrigen Decken. Taktisch perfekter Ort für unbemerkte Treffen.
 - **Kategorie:** **Wirtschaft**; **Name / Ort:** Der Schrottmarkt; **Funktion & Nutzen für die Helden:** Informeller Tauschplatz. Hier lassen sich umfunktionierte Materialien oder "verlorene" Wertgegenstände erwerben.
@@ -45,7 +45,7 @@ Klassische menschliche Infrastruktur fehlt. Gebäude sind rein zweckmäßig oder
 
 ## Interaktionen & Erkenntnisse der Gruppe
 
-*Noch keine Beobachtungen der Gruppe festgehalten.*
+- Im südlichen Sulak verschwanden Goblins bei brauner Schlacke; das Friedensfest fand mit Erlaubnis der Schamanin im Sulak statt.
 
 ---
 
@@ -53,6 +53,9 @@ Klassische menschliche Infrastruktur fehlt. Gebäude sind rein zweckmäßig oder
 
 ## 👥 Verbundene NSC
 
+- [[bruutsch|Bruutsch]]
+- [[garok|Garok]]
+- [[mantka-riiba|Mantka Riiba]]
 
 <!-- nav:start -->
 **Gehört zu:** [[festum|Festum]]
