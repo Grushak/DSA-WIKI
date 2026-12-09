@@ -232,9 +232,16 @@ plugins:
   - source: github:quartz-community/footer
     enabled: true
     options:
+      message: '<span class="nuetzliche-links-titel">Nützliche Links</span>'
       links:
-        GitHub: https://github.com/jackyzha0/quartz
-        Discord Community: https://discord.gg/cRFFHYye7t
+        Ulisses Regelwiki: https://dsa.ulisses-regelwiki.de/
+        Wiki Aventurica: https://de.wiki-aventurica.de/wiki/Willkommen_im_Wiki_Aventurica!
+        Avesmaps: https://avesmaps.de/
+        RPGenerator (Namen): https://rpgenerator.net/
+        elf.findet.org: https://elf.findet.org/
+    layout:
+      position: right
+      priority: 40
   - source: github:quartz-community/recent-notes
     enabled: false
   - source: github:quartz-community/spacer

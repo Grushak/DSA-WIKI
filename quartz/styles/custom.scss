@@ -28,3 +28,36 @@ td:has(img[width="300"]) {
 td:has(img[width="120"]) {
   vertical-align: top;
 }
+
+// Nützliche Links: Footer-Komponente in der rechten Seitenleiste (unter dem Inhaltsverzeichnis)
+.right.sidebar footer {
+  margin: 0;
+  opacity: 1;
+  & > p:first-child {
+    display: none; // "Created with Quartz" nur unten anzeigen
+  }
+  & .footer-message {
+    margin: 0;
+  }
+  & .nuetzliche-links-titel {
+    display: block;
+    font-family: var(--headerFont);
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--dark);
+    margin: 0 0 0.5rem 0;
+  }
+  & ul {
+    flex-direction: column;
+    gap: 0.35rem;
+    margin-top: 0;
+  }
+  & a {
+    color: var(--secondary);
+  }
+}
+// unten auf der Seite nur noch "Created with Quartz", keine doppelte Linkliste
+.page-footer footer .footer-message,
+.page-footer footer ul {
+  display: none;
+}
