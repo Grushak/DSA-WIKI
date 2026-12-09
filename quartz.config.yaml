@@ -232,7 +232,6 @@ plugins:
   - source: github:quartz-community/footer
     enabled: true
     options:
-      message: '<span class="nuetzliche-links-titel">Nützliche Links</span>'
       links:
         Ulisses Regelwiki: https://dsa.ulisses-regelwiki.de/
         Wiki Aventurica: https://de.wiki-aventurica.de/wiki/Willkommen_im_Wiki_Aventurica!

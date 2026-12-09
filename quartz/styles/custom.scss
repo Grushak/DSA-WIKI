@@ -36,10 +36,8 @@ td:has(img[width="120"]) {
   & > p:first-child {
     display: none; // "Created with Quartz" nur unten anzeigen
   }
-  & .footer-message {
-    margin: 0;
-  }
-  & .nuetzliche-links-titel {
+  &::before {
+    content: "Nützliche Links";
     display: block;
     font-family: var(--headerFont);
     font-weight: 700;
@@ -57,7 +55,6 @@ td:has(img[width="120"]) {
   }
 }
 // unten auf der Seite nur noch "Created with Quartz", keine doppelte Linkliste
-.page-footer footer .footer-message,
 .page-footer footer ul {
   display: none;
 }
