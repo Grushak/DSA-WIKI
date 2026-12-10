@@ -73,4 +73,9 @@ body[data-slug="index"] .page-footer .graph {
   & .graph-outer {
     height: 600px;
   }
+  // Vollbild-Graph nur über den kleinen Graphen rechts öffnen (sonst doppelt)
+  & .global-graph-icon,
+  & .global-graph-outer {
+    display: none !important;
+  }
 }

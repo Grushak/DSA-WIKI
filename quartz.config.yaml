@@ -167,6 +167,9 @@ plugins:
   - source: github:quartz-community/explorer
     enabled: true
     options:
+      title: Übersicht
+      mapFn: |
+        (node) => { const n = { gegenstaende: "Gegenstände", personen: "Personen", helden: "Helden der Gruppe", kampagne: "Kampagne" }; if (node.isFolder && n[node.slugSegment]) node.displayName = n[node.slugSegment] }
       filterFn: |
         (node) => node.name !== "assets" && node.slugSegment !== "assets" && node.name !== "content"
       sortFn: |
@@ -182,7 +185,6 @@ plugins:
     layout:
       position: right
       priority: 10
-      condition: not-index
   # Startseite: großer globaler Graph unter dem Tagebucheintrag
   - source: github:quartz-community/graph
     enabled: true
