@@ -16,7 +16,7 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Cinzel
+      header: Uncial Antiqua
       body: EB Garamond
       code: JetBrains Mono
     colors:
@@ -110,6 +110,18 @@ plugins:
     order: 92
   - source: github:quartz-community/fonts
     enabled: true
+    options:
+      fontOrigin: googleFonts
+      header:
+        name: Uncial Antiqua
+        weights: [400]
+      title:
+        name: Uncial Antiqua
+        weights: [400]
+      body:
+        name: EB Garamond
+        weights: [400, 600]
+        includeItalic: true
   - source: github:quartz-community/remove-draft
     enabled: true
   - source: github:quartz-community/explicit-publish
