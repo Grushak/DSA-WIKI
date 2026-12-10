@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: Das Abenteuer beginnt
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true

@@ -29,7 +29,7 @@ td:has(img[width="120"]) {
   vertical-align: top;
 }
 
-// Nützliche Links: Footer-Komponente in der rechten Seitenleiste (unter dem Inhaltsverzeichnis)
+// Hilfreiche Links: Footer-Komponente in der rechten Seitenleiste (unter dem Inhaltsverzeichnis)
 .right.sidebar footer {
   margin: 0;
   opacity: 1;
@@ -37,7 +37,7 @@ td:has(img[width="120"]) {
     display: none; // "Created with Quartz" nur unten anzeigen
   }
   &::before {
-    content: "Nützliche Links";
+    content: "Hilfreiche Links";
     display: block;
     font-family: var(--headerFont);
     font-weight: 700;
@@ -55,6 +55,8 @@ td:has(img[width="120"]) {
   }
 }
 // unten auf der Seite nur noch "Created with Quartz", keine doppelte Linkliste
+// (der untere Footer steht im Frame direkt hinter der rechten Seitenleiste)
+.right.sidebar ~ footer ul,
 .page-footer footer ul {
   display: none;
 }

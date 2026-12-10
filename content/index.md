@@ -4,6 +4,7 @@ type: "Startseite"
 status: "Aktiv"
 tags: []
 aliases: []
+enableToc: false
 draft: false
 ---
 
@@ -17,8 +18,3 @@ Eine Zusammenfassung für unsere Berliner Rollenspielrunde.
 > Den Gefährten wurde eine Rondra-Knappin zugeteilt: [[leudara-von-firunen|Leudara Argentalis von Firunen]]. „Feuchter Lehmboden in Geertjas Hütte“ – ein Hinweis auf ihre Vergangenheit? Die Anhörung im Inneren Rat war erfolgreich: Im Morgengrauen sollte die Trommel in die Magierakademie gebracht werden. Am Abend sahen die Gefährten zu, wie sie in eine Transportkiste umgelagert wurde; den Schlüssel verwahrte Timpski. Sie übernachteten im Raum vor der Asservatenkammer. Alle schliefen – bis auf zwei Wachen und Jalani.
 >
 > [[was-bisher-geschah|→ Weiterlesen: Was bisher geschah]]
-
-## Navigation
-- [[dere|🗺️ Dere]]
-- [[geschichte|📜 Geschichte]]
-- [[glaube|🙏 Glaube]]
