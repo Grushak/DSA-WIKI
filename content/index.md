@@ -5,6 +5,7 @@ status: "Aktiv"
 tags: []
 aliases: []
 enableToc: false
+quartz-properties: false
 draft: false
 ---
 

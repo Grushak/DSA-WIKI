@@ -60,3 +60,9 @@ td:has(img[width="120"]) {
 .page-footer footer ul {
   display: none;
 }
+
+// Startseite: breitere Mittelspalte, damit das Begrüßungsbild größer wird
+// (Quartz begrenzt die Seite sonst auf 1500px; die Seitenleisten bleiben gleich breit)
+body[data-slug="index"] .page {
+  max-width: 1900px;
+}
