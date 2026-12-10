@@ -182,6 +182,24 @@ plugins:
     layout:
       position: right
       priority: 10
+      condition: not-index
+  # Startseite: großer globaler Graph unter dem Tagebucheintrag
+  - source: github:quartz-community/graph
+    enabled: true
+    options:
+      localGraph:
+        depth: -1
+        scale: 0.9
+        repelForce: 0.5
+        centerForce: 0.2
+        linkDistance: 30
+        fontSize: 0.6
+        focusOnHover: true
+        enableRadial: true
+    layout:
+      position: afterBody
+      priority: 10
+      condition: is-index
   - source: github:quartz-community/search
     enabled: true
     layout:

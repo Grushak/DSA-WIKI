@@ -66,3 +66,11 @@ td:has(img[width="120"]) {
 body[data-slug="index"] .page {
   max-width: 1900px;
 }
+
+// Startseite: großer globaler Graph unter dem Tagebucheintrag
+body[data-slug="index"] .page-footer .graph {
+  width: 100%;
+  & .graph-outer {
+    height: 600px;
+  }
+}
