@@ -1,5 +1,5 @@
 ---
-title: "Master-Akte: Elkman Timpski (Hauptmann der Stadtgarde)"
+title: "Elkman Timpski"
 type: Charakter
 status: Bekannt
 tags:
@@ -9,11 +9,11 @@ aliases: []
 draft: false
 ---
 
-# 👤 Elkman Timpski (Hauptmann der Stadtgarde)
+# 👤 Elkman Timpski
 
 |           🖼️ Bild           | 📋 Datenblatt                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 | :--------------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| ![[elkman-timpski.png\|300]] | ![[wappen-festum-stadt-2.png\|120]]<br><br>**I. Titel & Name:** Elkman Timpski (Hauptmann der Stadtgarde)<br><br>**II. Kurzname:** Elkman<br><br>**Kategorie:** [[krieger\|Krieger]], [[politiker\|Politiker]]<br><br>**III. Aussehen:**<br><br>Geboren 1006 BF (ca. 32 Jahre). Klein und drahtig im Auftreten, besitzt aber ein leicht pausbäckiges Gesicht. Er hat schütteres rötliches Haar und trägt oft einen ungepflegten Dreitagebart. Seine Stimme ist lautstark und blechern.<br><br>**IV. Charakter / Verhalten:**<br><br>"Ich sorge für Ordnung in dieser Stadt. Wer das Festumer Brauchtum stört, der stört den Frieden. Und Frieden ist eine teure Ware." Er verachtet den Adel ("blaublütige Nichtskönner") zutiefst und misstraut jedem, der nicht fest in der bornländischen Tradition verwurzelt ist ("Zugereiste"). |
+| ![[elkman-timpski.png\|300]] | ![[wappen-festum-stadt-2.png\|120]]<br><br>**I. Titel & Name:** Hauptmann Elkman Timpski<br><br>**II. Kurzname:** Elkman<br><br>**Kategorie:** [[krieger\|Krieger]], [[politiker\|Politiker]]<br><br>**III. Aussehen:**<br><br>Geboren 1006 BF (ca. 32 Jahre). Klein und drahtig im Auftreten, besitzt aber ein leicht pausbäckiges Gesicht. Er hat schütteres rötliches Haar und trägt oft einen ungepflegten Dreitagebart. Seine Stimme ist lautstark und blechern.<br><br>**IV. Charakter / Verhalten:**<br><br>"Ich sorge für Ordnung in dieser Stadt. Wer das Festumer Brauchtum stört, der stört den Frieden. Und Frieden ist eine teure Ware." Er verachtet den Adel ("blaublütige Nichtskönner") zutiefst und misstraut jedem, der nicht fest in der bornländischen Tradition verwurzelt ist ("Zugereiste"). |
 
 ## 1. Hintergrund & Biografie
 

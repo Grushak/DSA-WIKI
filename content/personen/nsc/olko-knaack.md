@@ -27,7 +27,6 @@ draft: false
 - **Position:** Adeptus minor der [[halle-des-quecksilbers|Halle des Quecksilbers]]
 - **Aufgaben:** Magische Analyse, Dokumentation archaischer Goblin-Rituale.
 - **Politische Stellung:** Fortschrittlicher Denker (Nandusjünger), der den Pöbel und den ineffizienten Hass der Patrioten verachtet.
-- **Restliche Infos:** Olko ist die zentrale katalytische Variable der Kampagne. Er personifiziert den Konflikt zwischen zivilisatorischem, akademischem Idealismus und der brutalen Realität.
 
 ## 2. Netzwerk & Beziehungen
 
@@ -35,7 +34,7 @@ draft: false
 
 ## 3. Interaktionen & Erkenntnisse der Gruppe
 
-- Schüler von Magister Wippflügler, begeisterter Anhänger des Umzugs.
+- Schüler von Magister Wippflügler, begeisterter Gegner des Umzugs.
 
 ---
 

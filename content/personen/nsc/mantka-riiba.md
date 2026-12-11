@@ -30,7 +30,7 @@ draft: false
 - **Position:** Goblin-Hochschamanin (Kasknuk-Priesterin), Heilerin & Matriarchin.
 - **Aufgaben:** Inoffizielle "Bürgermeisterin" des Goblin-Ghetto Suulak.
 - **Politische Stellung:** Verhandelt auf Augenhöhe mit dem Festumer Stadtrat und den Pfeffersäcken.
-- **Restliche Infos:** Sie führt die Festumer Goblins unbeschadet durch die rassistischen Atmaskot-Unruhen. Sie ist brillanter als die meisten Gelehrten, spielt aber die Rolle der "schlauen Rattenfänger-Chefin" perfekt.
+- **Restliche Infos:** Sie führt die Festumer Goblins unbeschadet durch die rassistischen Atmaskot-Unruhen.
 
 ## 2. Netzwerk & Beziehungen
 

@@ -18,7 +18,7 @@ draft: false
 
 | 🖼️ Bild | 📋 Datenblatt |
 |:-:|:--|
-| ![[huldia-guhla.jpg\|300]] | ![[wappen-festum-stadt-2.png\|120]]<br><br>**I. Titel & Name:** Huldia Guhla<br><br>**II. Kurzname:** Huldia<br><br>**Kategorie:** [[unterwelt\|Unterwelt]]<br><br>**III. Aussehen:**<br><br>Drahtig, flink und funktional. Sie trägt eng anliegende Kleidung aus dunklem Stoff und gegerbtem Leder, ein dunkles Halstuch zur Identitätsverschleierung sowie ein stabiles Kletterseil um die Hüfte.<br><br>**IV. Charakter / Verhalten:**<br><br>Wortgewandt, klug und gerissen. Sie sieht ihre Arbeit als Gottesdienst für Phex. Sie lehnt Gewalt ab und verlässt sich vollkommen auf ihre Schnelligkeit und ihren Verstand. *"Ein Schloss ist nur ein Versprechen, das man noch nicht eingelöst hat. Und Gold? Gold fühlt sich in einer warmen Tasche viel wohler als in einer kalten Truhe."* |
+| ![[huldia-guhla-portrait.jpg\|300]] | ![[wappen-festum-stadt-2.png\|120]]<br><br>**I. Titel & Name:** Huldia Guhla<br><br>**II. Kurzname:** Huldia<br><br>**Kategorie:** [[unterwelt\|Unterwelt]]<br><br>**III. Aussehen:**<br><br>Drahtig, flink und funktional. Sie trägt eng anliegende Kleidung aus dunklem Stoff und gegerbtem Leder, ein dunkles Halstuch zur Identitätsverschleierung sowie ein stabiles Kletterseil um die Hüfte.<br><br>**IV. Charakter / Verhalten:**<br><br>Wortgewandt, klug und gerissen. Sie sieht ihre Arbeit als Gottesdienst für Phex. Sie lehnt Gewalt ab und verlässt sich vollkommen auf ihre Schnelligkeit und ihren Verstand. *"Ein Schloss ist nur ein Versprechen, das man noch nicht eingelöst hat. Und Gold? Gold fühlt sich in einer warmen Tasche viel wohler als in einer kalten Truhe."* |
 
 ## 1. Hintergrund & Biografie
 
@@ -36,7 +36,7 @@ draft: false
 
 ## 3. Interaktionen & Erkenntnisse der Gruppe
 
-- Ein Zettel der Phexkirche kündigte an, dass sie (mit Okil Kawaszek) auftauchen werde.
+- Ein Zettel der Phexkirche kündigte an, dass sie auftauchen werde.
 
 ---
 
