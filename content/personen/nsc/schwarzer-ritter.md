@@ -14,7 +14,7 @@ draft: false
 
 | 🖼️ Bild | 📋 Datenblatt |
 |:-:|:--|
-| ![[personen-index.jpg\|300]] | ![[wappen-festum-stadt-2.png\|120]]<br><br>**I. Titel & Name:** Der schwarze Ritter<br><br>**II. Kurzname:** Schwarzer Ritter<br><br>**Kategorie:** [[krieger\|Krieger]]<br><br>**III. Aussehen:**<br><br>Schwarze Kleidung und schwarze Vollrüstung, dunkler Umhang mit Lotusblüte.<br><br>**IV. Charakter / Verhalten:**<br><br>*Noch nicht beschrieben.* |
+| ![[schwarzer-ritter.jpg\|300]] | ![[wappen-festum-stadt-2.png\|120]]<br><br>**I. Titel & Name:** Der schwarze Ritter<br><br>**II. Kurzname:** Schwarzer Ritter<br><br>**Kategorie:** [[krieger\|Krieger]]<br><br>**III. Aussehen:**<br><br>Schwarze Kleidung und schwarze Vollrüstung, dunkler Umhang mit Lotusblüte.<br><br>**IV. Charakter / Verhalten:**<br><br>*Noch nicht beschrieben.* |
 
 ## 1. Hintergrund & Biografie
 
