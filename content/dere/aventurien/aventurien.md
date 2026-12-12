@@ -57,5 +57,4 @@ Das Schicksal der Sterblichen in Aventurien wird nicht nur durch Politik gelenkt
 - [[gareth|📍 Gareth]]
 - [[kosch|🗺️ Kosch]]
 - [[vallusa|📍 Vallusa]]
-- [[wichtige-orte|🏛️ Wichtige Orte]]
 <!-- nav:end -->
