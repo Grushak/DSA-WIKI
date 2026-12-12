@@ -21,6 +21,10 @@ draft: false
 > **Typ:** Ort
 > **Status:** Bekannt
 
+| 🖼️ Bild | 🛡️ Wappen |
+|---|---|
+| ![[akademie-halle-des-quecksilbers.jpg\|420]] | ![[halledesquecksilberswappen.jpg\|140]] |
+
 ## Kurzbeschreibung
 Die _Academia Magica Transformatorica Festumiensis_ ist eine bodenständige, gut ausgestattete Magierschule, die den praktischen (und profitablen) Nutzen der Magie in den Vordergrund stellt. 
 
@@ -45,6 +49,8 @@ Die _Academia Magica Transformatorica Festumiensis_ ist eine bodenständige, gut
 - Dort fanden sich dämonisch hergestellte Münzen; Wassili studiert und lehrt hier. Die Trommel soll hier untersucht werden.
 
 ---
+
+*Siehe auch: [[magierakademien|Übersicht aller Magierakademien]]. Bild: DereGlobus-3D-Modell von Thethan (Wiki Aventurica, CC BY-NC-SA 3.0).*
 
 <!-- nav:start -->
 **Gehört zu:** [[hesindendorf|Hesindendorf]]

@@ -56,6 +56,6 @@ Das Schicksal der Sterblichen in Aventurien wird nicht nur durch Politik gelenkt
 - [[bornland|📜 Das Bornland]]
 - [[gareth|📍 Gareth]]
 - [[kosch|🗺️ Kosch]]
-- [[stoerrebrandt-kolleg|📍 Stoerrebrandt-Kolleg]]
 - [[vallusa|📍 Vallusa]]
+- [[wichtige-orte|🏛️ Wichtige Orte]]
 <!-- nav:end -->
