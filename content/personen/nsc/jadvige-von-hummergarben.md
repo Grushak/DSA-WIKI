@@ -17,7 +17,7 @@ draft: false
 
 | 🖼️ Bild | 📋 Datenblatt |
 |:-:|:--|
-| ![[personen-index.jpg\|300]] | ![[trollkopf.jpg\|120]]<br><br>**I. Titel & Name:** Jadvige von Hummergarben<br><br>**II. Kurzname:** Jadvige<br><br>**Kategorie:** [[Adel\|Adel]], [[krieger\|Krieger]], [[politiker\|Politiker]]<br><br>**III. Aussehen:**<br><br>*Historische Darstellung als Marschallin des Theaterordens in schwerer Rüstung.*<br><br>**IV. Charakter / Verhalten:**<br><br>Eine entschlossene Marschallin, die das Land wie kein zweiter kannte. Sie war brillant, strategisch versiert und gnadenlos in der Verfolgung ihrer Ziele. |
+| ![[personen-index.jpg\|300]] | ![[wappen-hummergarben.png\|120]]<br><br>**I. Titel & Name:** Jadvige von Hummergarben<br><br>**II. Kurzname:** Jadvige<br><br>**Kategorie:** [[Adel\|Adel]], [[krieger\|Krieger]], [[politiker\|Politiker]]<br><br>**III. Aussehen:**<br><br>*Historische Darstellung als Marschallin des Theaterordens in schwerer Rüstung.*<br><br>**IV. Charakter / Verhalten:**<br><br>Eine entschlossene Marschallin, die das Land wie kein zweiter kannte. Sie war brillant, strategisch versiert und gnadenlos in der Verfolgung ihrer Ziele. |
 
 ### 📝 Weitere Details
 - **Position:** Marschallin des Theaterordens
@@ -35,6 +35,8 @@ draft: false
 - 263 BF Marschallin; 264 BF verbot sie den Norbarden jeglichen Landbesitz. Laut einer Weissagung kämpfte sie gegen Kunga Sula.
 
 ---
+
+*Bildnachweis: Wappen: Benutzer Eckhard, [Wiki Aventurica](https://de.wiki-aventurica.de), Free Art License*
 
 <!-- nav:start -->
 **Gehört zu:** [[nsc|Nichtspielercharaktere]]

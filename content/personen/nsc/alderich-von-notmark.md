@@ -18,7 +18,7 @@ draft: false
 
 | 🖼️ Bild | 📋 Datenblatt |
 |:-:|:--|
-| ![[personen-index.jpg\|300]] | ![[bornland.jpg\|120]]<br><br>**I. Titel & Name:** Alderich von Notmark<br><br>**II. Kurzname:** Alderich<br><br>**Kategorie:** [[Adel\|Adel]]<br><br>**III. Aussehen:**<br><br>*Noch nicht beschrieben.*<br><br>**IV. Charakter / Verhalten:**<br><br>*Noch nicht beschrieben.* |
+| ![[personen-index.jpg\|300]] | ![[wappen-notmark.png\|120]]<br><br>**I. Titel & Name:** Alderich von Notmark<br><br>**II. Kurzname:** Alderich<br><br>**Kategorie:** [[Adel\|Adel]]<br><br>**III. Aussehen:**<br><br>*Noch nicht beschrieben.*<br><br>**IV. Charakter / Verhalten:**<br><br>*Noch nicht beschrieben.* |
 
 ### 📝 Weitere Details
 - **Position:** Graf von Notmark, Herrscher von Notmark, Bronnjar
@@ -35,6 +35,8 @@ draft: false
 *Noch keine Beobachtungen der Gruppe festgehalten.*
 
 ---
+
+*Bildnachweis: Wappen: Benutzer Xeledons Spottdrossel, [Wiki Aventurica](https://de.wiki-aventurica.de), gemeinfrei*
 
 <!-- nav:start -->
 **Gehört zu:** [[nsc|Nichtspielercharaktere]]

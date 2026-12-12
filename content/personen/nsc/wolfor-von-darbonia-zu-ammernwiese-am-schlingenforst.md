@@ -13,7 +13,7 @@ draft: false
 
 | 🖼️ Bild | 📋 Datenblatt |
 |:-:|:--|
-| ![[personen-index.jpg\|300]] | ![[bornland.jpg\|120]]<br><br>**I. Titel & Name:** Wolfor von Darbonia zu Ammernwiese am Schlingenforst<br><br>**II. Kurzname:** Wolfor<br><br>**Kategorie:** [[Adel\|Adel]]<br><br>**III. Aussehen:**<br><br>17 Jahre; nach der neuesten Mode gekleidet und nach Parfüm duftend.<br><br>**IV. Charakter / Verhalten:**<br><br>Selbstüberschätzend und gern im Mittelpunkt. |
+| ![[personen-index.jpg\|300]] | ![[wappen-darbonia.png\|120]]<br><br>**I. Titel & Name:** Wolfor von Darbonia zu Ammernwiese am Schlingenforst<br><br>**II. Kurzname:** Wolfor<br><br>**Kategorie:** [[Adel\|Adel]]<br><br>**III. Aussehen:**<br><br>17 Jahre; nach der neuesten Mode gekleidet und nach Parfüm duftend.<br><br>**IV. Charakter / Verhalten:**<br><br>Selbstüberschätzend und gern im Mittelpunkt. |
 
 ## 1. Hintergrund & Biografie
 
@@ -29,6 +29,8 @@ draft: false
 *Noch keine Beobachtungen der Gruppe festgehalten.*
 
 ---
+
+*Bildnachweis: Wappen (inoffiziell): Benutzer Orci, [Wiki Aventurica](https://de.wiki-aventurica.de), CC BY 3.0*
 
 <!-- nav:start -->
 **Gehört zu:** [[nsc|Nichtspielercharaktere]]

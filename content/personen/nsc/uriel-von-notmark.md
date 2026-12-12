@@ -13,7 +13,7 @@ draft: false
 
 | 🖼️ Bild | 📋 Datenblatt |
 |:-:|:--|
-| ![[personen-index.jpg\|300]] | ![[bornland.jpg\|120]]<br><br>**I. Titel & Name:** Uriel von Notmark<br><br>**II. Kurzname:** Uriel von Notmark<br><br>**Kategorie:** [[Adel\|Adel]]<br><br>**III. Aussehen:**<br><br>*Noch nicht beschrieben.*<br><br>**IV. Charakter / Verhalten:**<br><br>*Noch nicht beschrieben.* |
+| ![[uriel-von-notmark.jpg\|300]] | ![[wappen-notmark.png\|120]]<br><br>**I. Titel & Name:** Uriel von Notmark<br><br>**II. Kurzname:** Uriel von Notmark<br><br>**Kategorie:** [[Adel\|Adel]]<br><br>**III. Aussehen:**<br><br>*Noch nicht beschrieben.*<br><br>**IV. Charakter / Verhalten:**<br><br>*Noch nicht beschrieben.* |
 
 ## 1. Hintergrund & Biografie
 
@@ -28,6 +28,8 @@ draft: false
 *Noch keine Beobachtungen der Gruppe festgehalten.*
 
 ---
+
+*Bildnachweis: Porträt: KI-Bild von Benutzer Tiamat, [Wiki Aventurica](https://de.wiki-aventurica.de), gemeinfrei · Wappen: Benutzer Xeledons Spottdrossel, [Wiki Aventurica](https://de.wiki-aventurica.de), gemeinfrei*
 
 <!-- nav:start -->
 **Gehört zu:** [[nsc|Nichtspielercharaktere]]

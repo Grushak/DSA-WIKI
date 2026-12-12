@@ -9,10 +9,8 @@ tags:
   - goblin
   - schamanin
   - unterwelt
-  - kunga-suula
 aliases:
   - Mantka
-  - Kunga Suula
 draft: false
 ---
 
