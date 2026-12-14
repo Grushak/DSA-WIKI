@@ -56,6 +56,10 @@ Dachboden
 
 ---
 
+## Aus den Quellen
+- Die Garnison liegt an der Stirnseite eines großen Exerzierplatzes (etwa 150 × 350 Schritt) mit Mauer und Torhaus.
+- Die Asservatenkammer liegt im zweiten von drei Stockwerken zwischen Schreibstuben, Wohnräumen der Gardisten und Gästezimmern; darunter Schreibstube mit Archiv und Rüstkammer, darüber ein Dachboden mit kleinem Brieftaubenschlag.
+
 <!-- nav:start -->
 **Gehört zu:** [[altstadt|Die Altstadt (Das Machtzentrum)]]
 <!-- nav:end -->

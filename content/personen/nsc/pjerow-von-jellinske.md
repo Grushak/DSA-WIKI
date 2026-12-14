@@ -29,7 +29,7 @@ draft: false
 
 ## 3. Interaktionen & Erkenntnisse der Gruppe
 
-- **Herkunft & Interessen:** Adliger und Gelehrter aus der Akademie der Geschichte des Bornlandes. Interessierte sich stark für die vom Blitz getroffene Esche in Wulzen.
+- **Herkunft & Interessen:** Adliger und Gelehrter aus der Akademie der Geschichte des Bornlandes. Interessierte sich stark für die vom Blitz getroffene [[vom-blitz-getroffene-esche|Esche]] in Wulzen.
 - **Verdacht:** Stand im Verdacht, mit dunklen Mächten im Bunde zu sein. Floh mit einer Kutsche voller magischer Rüben und sprengte sich bei der Verfolgung versehentlich selbst in die Luft.
 - **Hinterlassenschaft:** Trug einen Siegelring mit einem Symbol ähnlich dem des Gottes Kor.
 - **Zeichen:** Auf seinem Nacken ein Symbol wie auf dem Siegelring (Kor-ähnlich).

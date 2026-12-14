@@ -15,6 +15,10 @@ draft: false
 
 # Rondrahain
 
+![[wappen-rondra.jpg|120]] ![[rondra-symbol.png|120]]
+
+**Gottheit:** [[rondra|Rondra]]
+
 > [!info] 📌 Steckbrief / Einordnung
 > **Typ:** Ort
 > **Status:** Neu

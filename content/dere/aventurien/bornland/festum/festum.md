@@ -140,6 +140,7 @@ Festum ist nicht homogen, sondern in hochgradig spezialisierte Zonen unterteilt,
 - [[hafen-festum|📍 Der Festumer Hafen]]
 - [[hesindendorf|📍 Hesindendorf]]
 - [[jodekspitze-boronstadt|📍 Jodekspitze & Boronstadt]]
+- [[kanalisation-festum|📍 Kanalisation von Festum]]
 - [[mauergaerten|📍 Die Mauergärten]]
 - [[neu-jergan|📍 Neu-Jergan]]
 - [[neustadt|📍 Neustadt]]

@@ -26,7 +26,7 @@ draft: false
 
 ## 3. Interaktionen & Erkenntnisse der Gruppe
 
-- Wurde am Tag nach dem Fest vermisst; die Helden fanden sie in der Kanalisation tot, ohne Haare und ohne Blut, seit mehr als 12 Stunden.
+- Wurde am Tag nach dem Fest vermisst; die Helden fanden sie in der [[kanalisation-festum|Kanalisation]] tot, ohne Haare und ohne Blut, seit mehr als 12 Stunden.
 - Die Boronkirche kümmert sich um ihre Überreste.
 
 ---

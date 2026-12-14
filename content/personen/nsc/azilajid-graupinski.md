@@ -48,7 +48,7 @@ Azilajid nutzt eine spezialisierte maraskanische Buskur-Tradition.
 
 ## 2. Netzwerk & Beziehungen
 
-- **Kontakte:** [[elkman-timpski|Hauptmann Elman Timpski]] (feindselig), [[berschin-walroder|Leutnant Berschin Walroder]], Die Helden
+- **Kontakte:** [[elkman-timpski|Hauptmann Elkman Timpski]] (feindselig), [[berschin-walroder|Leutnant Berschin Walroder]], Die Helden
 
 ## 3. Interaktionen & Erkenntnisse der Gruppe
 

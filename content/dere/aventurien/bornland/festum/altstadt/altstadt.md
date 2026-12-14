@@ -86,4 +86,5 @@ Dieses Viertel bündelt die exekutive, legislative und internationale diplomatis
 - [[thalusa-kontor|📍 Thalusa-Kontor]]
 - [[wildganstempel-der-travia|📍 Wildganstempel der Travia]]
 - [[zum-bronnjaren-stolz|📍 Zum Bronnjaren-Stolz]]
+- [[rathaus-festum|📍 Rathaus von Festum]]
 <!-- nav:end -->

@@ -19,7 +19,7 @@ draft: false
 
 ## 1. Hintergrund & Biografie
 
-- **Rolle:** Geist eines Gardisten aus Atmaskots Zeit in der Kanalisation
+- **Rolle:** Geist eines Gardisten aus Atmaskots Zeit in der [[kanalisation-festum|Kanalisation]]
 
 ## 2. Netzwerk & Beziehungen
 

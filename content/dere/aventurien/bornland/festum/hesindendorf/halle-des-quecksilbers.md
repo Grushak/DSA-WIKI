@@ -23,8 +23,8 @@ draft: false
 > **Gilde:** Große Graue Gilde des Geistes
 > **Status:** Bekannt
 
-| 🖼️ Bild | 🛡️ Wappen |
-|---|---|
+| 🖼️ Bild                                      | 🛡️ Wappen                               |
+| --------------------------------------------- | ---------------------------------------- |
 | ![[akademie-halle-des-quecksilbers.jpg\|420]] | ![[halledesquecksilberswappen.jpg\|140]] |
 
 ## Kurzbeschreibung
@@ -49,7 +49,7 @@ Unter Kollegen gilt die Schule als weltoffen und angesehen – mit dem Ruf, den 
 - **um 310 BF:** Erzmagus Mandricon gründet die Akademie und entdeckt die seit der Zeit Hela-Horas' verschollenen Kugelzauber wieder.
 - **um 530 BF:** Der namensgebende Quecksilberkristall verschwindet. Das rund 50 Stein schwere Gebilde aus Bergkristall, Silber und Quecksilber stand zwischen Haupttor und Tempel und veränderte sich so, dass man daran das Wetter ablesen konnte; gefunden worden war es in den Eiszinnen. Es verschwand in einem Schneesturm, der Festum einen Tag lang verdunkelte – zwei Nachtwächter wollen damals riesige Schneeschrate über die Stadtmauer klettern gesehen haben. *(Wiki Aventurica nennt 479 BF.)*
 - **590 BF:** Der Abgänger und Erzmagier Urnislaw von Uspiaunen eint die bornländischen Magier und bewahrt Land und Schule vor den Magierkriegen.
-- **605 BF:** Aus Havena vertriebene Alchimisten lassen sich in Festum nieder und gründen die **Zinnober-Laboratorien** als alchimistischen Zweig der Akademie.
+- **605 BF:** Alchimisten, die aus Havena fliehen mussten, finden in Festum eine neue Heimat; mit ihnen entstehen die **Zinnober-Laboratorien**, der alchimistische Arm der Akademie.
 - **839 BF:** Zwei Drachen aus dem Ehernen Schwert tragen ihren Paarungskampf über der Stadt aus. Die Halle wird beschädigt, viele Magister sterben; die Schule wird geschlossen und erst 847 BF neu begründet.
 - **971 BF:** Die Zinnober-Laboratorien brennen bei einem Versuch mit extrem heißem Feuer aus (der „Salamanderbrand“).
 - **1006 BF:** Der Alchimistenbund vom **Roten Salamander** zieht von Norburg nach Festum, direkt neben die Akademie.
@@ -127,7 +127,7 @@ Die Akademie bietet u. a. Artefakterschaffung, magische Beratung, Entzauberung, 
 
 ---
 
-*Quellen: Hallen arkaner Macht (DSA4), S. 97–107, in eigenen Worten zusammengefasst; Wiki Aventurica. Siehe auch: Übersicht aller Magierakademien. Bild: DereGlobus-3D-Modell von Thethan (Wiki Aventurica, CC BY-NC-SA 3.0).*
+*Quellen: Hallen arkaner Macht (DSA4), S. 97–107, in eigenen Worten zusammengefasst; Wiki Aventurica. Siehe auch: [[magierakademien|Übersicht aller Magierakademien]]. Bild: DereGlobus-3D-Modell von Thethan (Wiki Aventurica, CC BY-NC-SA 3.0).*
 
 <!-- nav:start -->
 **Gehört zu:** [[hesindendorf|Hesindendorf]]

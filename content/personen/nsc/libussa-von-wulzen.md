@@ -39,7 +39,7 @@ draft: false
 ## 3. Interaktionen & Erkenntnisse der Gruppe
 
 - **Charakter:** Kommt nur mit Personen klar, die ihr nicht widersprechen.
-- **Esche:** Ließ die gespaltene Esche am Trollkopf absägen. Die Gruppe geriet deshalb mit ihr in Konflikt.
+- **Esche:** Ließ die gespaltene [[vom-blitz-getroffene-esche|Esche]] am [[trollkopf-von-wulzen|Trollkopf]] absägen. Die Gruppe geriet deshalb mit ihr in Konflikt.
 - **Verbannung:** Wurde später für 3 Jahre verbannt, nachdem sie ihr Fehlverhalten gegenüber ihrem Großvater gestand.
 - Hielt die Helden fest und ließ sie auf dem Gut unterbringen; reagierte verständnisvoll auf Prähngundes Bitte, die Gebeine aus dem alten Speicher zu bestatten und den Speicher wieder aufzubauen.
 

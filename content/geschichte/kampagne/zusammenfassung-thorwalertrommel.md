@@ -72,11 +72,11 @@ draft: false
 
 - **Stadtgesellschaft & Politik:**
 
-- **Elman Timpski:** Hauptmann der Garde & Verantwortlicher für den Umzug.
+- **Elkman Timpski:** Hauptmann der Garde & Verantwortlicher für den Umzug.
     
 - **Ehemaliger Adelsmarschall:** Die Gruppe folgte einer Einladung, brachte Alkohol als Gastgeschenk mit und diskutierte die politische Lage.
     
-- **Wratislaw Makartschick:** Ein rassistischer Bornländer, der im Hafen zusammengeschlagen wurde. Jalani half ihm und brachte ihn zum _"Bojarenstolz"_ (Adelstaverne). Er offenbarte den starken Fremdenhass in der Stadt (gegen Norbarden, Thorwaler, Goblins).
+- **Wratislaw Makartschick:** Ein rassistischer Bornländer, der im Hafen zusammengeschlagen wurde. Jalani half ihm und brachte ihn zum _"Bronnjarenstolz"_ (Adelstaverne). Er offenbarte den starken Fremdenhass in der Stadt (gegen Norbarden, Thorwaler, Goblins).
     
 
 - **Unterwelt & Gassen:**
@@ -100,7 +100,7 @@ Marquis Horathio hat sich für Wassili folgende Recherche-Ziele in der Akademieb
     
 - Informationen zum alten Theaterorden sammeln.
     
-- Recherche zu Kraftlinien-Magie im Bornland (speziell die Achse Valusa - Trollkopf - Festum).
+- Recherche zu Kraftlinien-Magie im Bornland (speziell die Achse Vallusa - Trollkopf - Festum).
 
 ## Interaktionen & Erkenntnisse der Gruppe
 

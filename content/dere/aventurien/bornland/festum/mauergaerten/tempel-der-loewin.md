@@ -14,6 +14,10 @@ draft: false
 
 # Tempel der Löwin
 
+![[wappen-rondra.jpg|120]] ![[rondra-symbol.png|120]]
+
+**Gottheit:** [[rondra|Rondra]]
+
 > [!info] 📌 Steckbrief / Einordnung
 > **Typ:** Ort
 > **Status:** Neu
@@ -31,9 +35,13 @@ Das Gebäude ist ein massiver, befestigter Bau aus grauem Stein, der Wehrhaftigk
 *   **Militärische Tradition:** Trainingsstätte für den Schwertkampf und Ort für theoretische Studien zur Taktik.
 *   **Rechtsprechung:** Ort für offizielle Duelle und die Eidesleistung von Kriegern, die in den Dienst der Krone oder des Ordens treten.
 
+## Bekannte Personen
+
+- [[gernot-von-halsingen|Gernot von Halsingen]] – Meister des Bundes der Senne Bornland
+
 ## Interaktionen & Erkenntnisse der Gruppe
 
-- Nach einem Ehren-Duell mit Wassili unterstützt der Vorsteher Jegor Makoridtan, Senne des Bornlandes, die Helden und lässt im Archiv nach dem Erwachen des Bornlandes, Dämonen, dem schwarzen Ritter und dem Theaterorden suchen.
+- Nach einem Ehren-Duell mit Wassili unterstützt der Vorsteher [[gernot-von-halsingen|Gernot von Halsingen]], Meister der Senne Bornland, die Helden und lässt im Archiv nach dem Erwachen des Bornlandes, Dämonen, dem schwarzen Ritter und dem Theaterorden suchen.
 
 ---
 

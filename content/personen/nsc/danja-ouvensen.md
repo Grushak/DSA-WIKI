@@ -22,7 +22,7 @@ draft: false
 
 * **Rasse:** Mensch
 * **Kultur:** Bornländerin
-* **Profession:** Kräuterhexe in Neu-Wulzen
+* **Profession:** Kräuterhexe in [[neu-wulzen|Neu-Wulzen]]
 * **Alter:** 51
 * **Herkunft:** Geboren in Neu-Wulzen
 

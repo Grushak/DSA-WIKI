@@ -28,7 +28,7 @@ draft: false
 
 ## 2. Netzwerk & Beziehungen
 
-- **Kontakte:** [[berschin-walroder|Berschin Walroder]], [[elkman-timpski|Hauptmann Elman Timpski]], Tjalf Fassleerer
+- **Kontakte:** [[berschin-walroder|Berschin Walroder]], [[elkman-timpski|Hauptmann Elkman Timpski]], Tjalf Fassleerer
 
 ## 3. Interaktionen & Erkenntnisse der Gruppe
 

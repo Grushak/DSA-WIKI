@@ -107,6 +107,9 @@ Vallusa ist eine bedeutende Hafenstadt auf einer Insel in der Mündung der Misa 
 
 ---
 
+## Aus den Quellen
+- Über die Küstenstraße und die Bornfähre ist Vallusa mit [[festum|Festum]] verbunden; auf halbem Weg liegt das Dorf Baldrom. An dieser Straße liegt auch [[neu-wulzen|Neu-Wulzen]].
+
 <!-- nav:start -->
 **Gehört zu:** [[aventurien|Aventurien]]
 

@@ -20,13 +20,13 @@ draft: false
 ### 📝 Weitere Details
 - **Position:** Seekadett, ziviler Ordner (Miliz-Nachzügler)
 - **Aufgaben:** Er wird den Helden für die Dauer des Sulak-Festes als ziviler Ordner mit einer Ghetto-Armbinde unterstellt.
-- **Politische Stellung:** Unterschicht (verarmte Festumer Familie). Er wurde von Hauptmann [[elkman-timpski|Elman Timpski]] aussortiert, da er nicht zum elitären, prestige-trächtigen Kreis der Bürgergarde gehört.
+- **Politische Stellung:** Unterschicht (verarmte Festumer Familie). Er wurde von Hauptmann [[elkman-timpski|Elkman Timpski]] aussortiert, da er nicht zum elitären, prestige-trächtigen Kreis der Bürgergarde gehört.
 - **Die Rekrutierung:** Leutnant [[berschin-walroder|Berschin Walroder]] übergab ihn (und drei andere) an die Helden. Offizielle Ausrede: „Zu spät zur Einarbeitung erschienen“. Er lässt sich von den Helden gut führen, bedarf wegen seiner Naivität im Ghetto jedoch eines wachsamen Auges.
 - **Logistik & Finanzen:** Die erste Sold-Hälfte wurde ihm bereits durch Berschin ausgezahlt. Die zweite Sold-Hälfte ist nach dem Fest offen und muss von den Helden als Protektoren aus eigener Tasche bezahlt werden.
 
 ## 2. Netzwerk & Beziehungen
 
-- **Kontakte:** [[berschin-walroder|Berschin Walroder]], [[elkman-timpski|Elman Timpski]]
+- **Kontakte:** [[berschin-walroder|Berschin Walroder]], [[elkman-timpski|Elkman Timpski]]
 
 ## 3. Interaktionen & Erkenntnisse der Gruppe
 

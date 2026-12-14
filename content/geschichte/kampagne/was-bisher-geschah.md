@@ -20,7 +20,7 @@ draft: false
 
 ### 2. Dezember 2025 – Die Esche von Neu-Wulzen
 
-Die Gefährten untersuchten die alte Esche von Neu-Wulzen. [[wassili-oljatow|Wassili]] spürte mit seiner magischen Analyse, wie aus den Wurzeln abwechselnd geistige und elementare Kraft pulsierte. Nachts, so hieß es, erscheine dort ein Geist. Und tatsächlich: Auf dem Rübenfest begegnete ihnen ein Toter – ein Mann, den [[jalani|Jalani]] schon aus einem Traum kannte, mit dem Zeichen der Peraine und einer Wunde auf der Brust. Vielleicht ein Gefallener aus den Rübenkriegen um 300 BF?
+Die Gefährten untersuchten die alte Esche von [[neu-wulzen|Neu-Wulzen]]. [[wassili-oljatow|Wassili]] spürte mit seiner magischen Analyse, wie aus den Wurzeln abwechselnd geistige und elementare Kraft pulsierte. Nachts, so hieß es, erscheine dort ein Geist. Und tatsächlich: Auf dem Rübenfest begegnete ihnen ein Toter – ein Mann, den [[jalani|Jalani]] schon aus einem Traum kannte, mit dem Zeichen der Peraine und einer Wunde auf der Brust. Vielleicht ein Gefallener aus den Rübenkriegen um 300 BF?
 
 Offen blieb, ob der Gelehrte im Dorf den Geist kannte. Jalani und die Geweihte [[praehngunde-aus-skorpsky|Prähngunde]] beteten zu Peraine, während [[oleana-fuxfehl|Oleana]] den Gelehrten bewachte, damit er sein Zimmer nicht verließ.
 
@@ -32,7 +32,7 @@ In der Nacht sägten drei Büttel im Auftrag der Bojarin die gespaltene Esche ab
 
 ### 16. Dezember 2025 – Borbarad-Taler
 
-Bei der Kräuterfrau fanden die Gefährten Goldtaler aus Borbarads Zeiten – und Wassilis Dämonenmal reagierte auf sie. In Schwanengestalt folgte Jalani der Geweihten und der Kräutersammlerin und belauschte, wie verständnisvoll die Bojarin auf Prähngundes Bitte einging: Die Gebeine aus dem alten Kornspeicher sollten boronsgefällig bestattet und der Speicher wieder aufgebaut werden. Noch am selben Abend wollte die Bojarin zum Volk sprechen. Der Historiker dagegen tobte, dass man die Helden noch nicht vertrieben habe, und schien etwas gegen die Bojarin in der Hand zu haben. Libussas Großvater, so erfuhr Jalani, war bei klarem Verstand, aber körperlich sehr schwach. Am nächsten Morgen sollten die Gebeine aus dem alten Speicher zur Ruhe gebettet werden.
+Bei der Kräuterfrau fanden die Gefährten Goldtaler aus Borbarads Zeiten – und Wassilis Dämonenmal reagierte auf sie. In Schwanengestalt folgte Jalani der Geweihten und der Kräutersammlerin und belauschte, wie verständnisvoll die Bojarin auf Prähngundes Bitte einging: Die Gebeine aus dem alten Kornspeicher sollten boronsgefällig bestattet und der Speicher wieder aufgebaut werden. Noch am selben Abend wollte die Bojarin zum Volk sprechen. Der Historiker dagegen tobte, dass man die Helden noch nicht vertrieben habe, und schien etwas gegen die Bojarin in der Hand zu haben. Libussas Großvater, so erfuhr Jalani, war bei klarem Verstand, aber körperlich sehr schwach. Am nächsten Morgen sollten die Gebeine aus dem [[alter-speicher|alten Speicher]] zur Ruhe gebettet werden.
 
 ### 13. Januar 2026 – Das Urteil
 
@@ -42,9 +42,9 @@ Der gefallene Perainegeweihte aus den Rübenkriegen wurde standesgemäß bestatt
 
 ### 20. Januar 2026 – Der Tempel im Sand
 
-Mit einer Kutsche fuhren die Gefährten von Neu-Wulzen nach Alt-Wulzen, bis eine hohe Düne den Weg versperrte. Zu Fuß ging es weiter, bis sie auf einem Plateau den Tempel unter dem Sand fanden. Durch ein Fenster drangen sie ein und entdeckten eine Bibliothek mit der Geschichte des Ishtan – vom „Herz des Hortes“, einem großen Edelstein, und von einem Dämonenpaktierer. Hinter einer Geheimtreppe im Untergeschoss lag eine zweite Bibliothek mit der von Mäusen angefressenen Geschichte von Alt- und Neu-Wulzen.
+Mit einer Kutsche fuhren die Gefährten von Neu-Wulzen nach [[wulzen|Alt-Wulzen]], bis eine hohe Düne den Weg versperrte. Zu Fuß ging es weiter, bis sie auf einem Plateau den [[der-versandete-tempel-in-wulzen|Tempel unter dem Sand]] fanden. Durch ein Fenster drangen sie ein und entdeckten eine Bibliothek mit der Geschichte des Ishtan – vom „Herz des Hortes“, einem großen Edelstein, und von einem Dämonenpaktierer. Hinter einer Geheimtreppe im Untergeschoss lag eine zweite Bibliothek mit der von Mäusen angefressenen Geschichte von Alt- und Neu-Wulzen.
 
-Zwei Gedanken ließen sie nicht los: Lag unter dem Trollkopf, dem Felsen mit der Esche, Ishtans Grab? Oder sollte man den ganzen Berg mit den Rüben sprengen?
+Zwei Gedanken ließen sie nicht los: Lag unter dem [[trollkopf-von-wulzen|Trollkopf]], dem Felsen mit der Esche, Ishtans Grab? Oder sollte man den ganzen Berg mit den Rüben sprengen?
 
 ### 17. Februar 2026 – Pjerows Ende
 
@@ -62,7 +62,7 @@ Das Fest war vorüber und der Schrein eingeweiht. Die Bojarin hatte ihrem Großv
 
 ### 10. März 2026 – Aufbruch nach Festum
 
-Die Gefährten entschieden sich, den Trollkopf wieder zu vergraben. In die alte, vom Blitz zerstörte Esche pflanzten sie einen jungen Baum, und die Geweihte Prähngunde segnete alles im Namen ihrer Göttin. Dann packten sie und brachen mit der Kutsche nach [[festum|Festum]] auf. Die Mine aus Wassilis Traum vermuteten sie nördlich von Festum, im Bornwald oder noch weiter im Norden.
+Die Gefährten entschieden sich, den Trollkopf wieder zu vergraben. In die alte, [[vom-blitz-getroffene-esche|vom Blitz zerstörte Esche]] pflanzten sie einen jungen Baum, und die Geweihte Prähngunde segnete alles im Namen ihrer Göttin. Dann packten sie und brachen mit der Kutsche nach [[festum|Festum]] auf. Die Mine aus Wassilis Traum vermuteten sie nördlich von Festum, im Bornwald oder noch weiter im Norden.
 
 ### 10. März 2026 – Ankunft in Festum
 
@@ -94,7 +94,7 @@ Was den Goblin zersetzt hatte, war Vitriol – benannt nach Viridor, teuer, vor 
 
 Dann besuchten die Gefährten die Kirchen. Die Praioten sahen im Fest eine willkommene Gelegenheit, von Recht und Ordnung zu predigen. Im Hesindetempel unter der Hochgeweihten [[linea-gaensekiel|Linea Gänsekiel]] schätzte man, dass das Fest die Geschichte Festums bewahre, sah die ausgeschmückte Gewalt aber mit Sorge. Die Phexkirche fand, das Fest lasse „Münzen wandern“, solange keine Gewalt im Spiel sei, und half beim Vervielfältigen und Verteilen der Flugblätter. Ein gefalteter Zettel kündigte an: [[okil-kawaszek|Okil Kawaszek]] und [[huldia-guhla|Huldia Guhla]] würden auftauchen.
 
-In den Büchern fanden sie Atmaskots Piratenmannschaft: den Thorwaler Atmaskot selbst, den beißenden Goblin Borzi Rossbutt, den haarigen Hünen Aki Palnotokison, der ein Werwolf gewesen sein soll, die Norbardin und Diebin Govilia Balschinski und den grün bemalten Giftmischer Robanjin Gaikadi. Dazu die Geschichte des Theaterordens: von der Gründung Festums 189 BF über, [[jadvige-von-hummergarben|Jadvige von Hummergarben]] und die Rübenkriege 274 BF bis zur letzten Niederlage am Drachenspalt 337 BF, als sieben Schiffe des Ordens gen Riesland in See stachen. Die Silberne Horde, so hieß es, waren Gesandte und Geweihte des Namenlosen. Rondragabund von Riedemer soll die Schwerter des Nordens verborgen haben, Leuchtfurten fiel durch Verrat und wurde geschleift, und 588 BF wurde in Arivor der Orden der heiligen Ardare gegründet. Korschreine, so lasen sie, sind blutig, gnadenlos und zweckdienlich; sein Zeichen ist der schwarze Panther. Wassili fand zudem einen Reisebericht aus den Rübenkriegen, der von „sehr zornigen“ Armeen und Feldherren sprach.
+In den Büchern fanden sie Atmaskots Piratenmannschaft: den Thorwaler Atmaskot selbst, den beißenden Goblin Borzi Rossbutt, den haarigen Hünen Aki Palnotokison, der ein Werwolf gewesen sein soll, die Norbardin und Diebin Govilia Balschinski und den grün bemalten Giftmischer Robanjin Gaikadi. Dazu die Geschichte des Theaterordens: von der Gründung Festums 189 BF über, [[jadvige-von-hummergarben|Jadvige von Hummergarben]] und die Rübenkriege 274 BF bis zur letzten Niederlage am Drachenspalt 337 BF, als sieben Schiffe des Ordens gen Riesland in See stachen. Die Silberne Horde, so hieß es, waren Gesandte und Geweihte des Namenlosen. Rondragabund von Riedemer soll die Schwerter des Nordens verborgen haben, Leufurten fiel durch Verrat und wurde geschleift, und 588 BF wurde in Arivor der Orden der heiligen Ardare gegründet. Korschreine, so lasen sie, sind blutig, gnadenlos und zweckdienlich; sein Zeichen ist der schwarze Panther. Wassili fand zudem einen Reisebericht aus den Rübenkriegen, der von „sehr zornigen“ Armeen und Feldherren sprach.
 
 ### 28. April 2026 – Die Bücher des Alchimisten
 
@@ -170,7 +170,7 @@ Viel lag nun vor ihnen: Für die Untersuchung der Trommel mussten sie vor dem Ra
 
 ### 20. Oktober 2026 – Vor dem Rat
 
-Nach der Anhörung stimmte der Rat zu: Die Trommel sollte in die Akademie gebracht und dort untersucht werden, bewacht von der Rondrakirche, der Garde und Magiern. Im [[tempel-der-loewin|Tempel der Löwin]] gewannen die Gefährten die Unterstützung von Jegor Makoridtan, dem Vorsteher, der auch im Archiv nach dem Erwachen des Bornlandes, den Dämonen, dem schwarzen Ritter und dem Theaterorden suchen ließ. Bei der Bienengöttin Mokoscha der Norbarden, deren Priesterin über und über mit Bienen bedeckt war, erfuhr Jalani: Die Geschichte vom „Erwachen“ wiederholt sich. Die Bibliothek der Hesindekirche bekam den Auftrag, dazu nachzuforschen. Der gefallene Wachmann wurde bestattet; auf Wassilis Wirken hin fand die Witwe eine Anstellung bei Kawaszek, und der Sohn darf eine Akademie besuchen.
+Nach der Anhörung stimmte der Rat zu: Die Trommel sollte in die Akademie gebracht und dort untersucht werden, bewacht von der Rondrakirche, der Garde und Magiern. Im [[tempel-der-loewin|Tempel der Löwin]] gewannen die Gefährten die Unterstützung von [[gernot-von-halsingen|Gernot von Halsingen]], dem Vorsteher und Meister der Senne Bornland, der auch im Archiv nach dem Erwachen des Bornlandes, den Dämonen, dem schwarzen Ritter und dem Theaterorden suchen ließ. Bei der Bienengöttin Mokoscha der Norbarden, deren Priesterin über und über mit Bienen bedeckt war, erfuhr Jalani: Die Geschichte vom „Erwachen“ wiederholt sich. Die Bibliothek der Hesindekirche bekam den Auftrag, dazu nachzuforschen. Der gefallene Wachmann wurde bestattet; auf Wassilis Wirken hin fand die Witwe eine Anstellung bei Kawaszek, und der Sohn darf eine Akademie besuchen.
 
 ### 10. November 2026 – Das Wappen
 
@@ -178,7 +178,7 @@ Noch zwei Tage bis zur Anhörung vor dem Inneren Rat. Die Gefährten kauften Hei
 
 ### 17. November 2026 – Die Spur in die Rote Sichel
 
-Die Spur führte zu Hamed bin Ismet, einem reichen Händler, der sich zwischen den Rübenkriegen und Atmaskots Zeit ein eigenes „bornisches Wappen“ geschaffen hatte – später Berater des Geschlechts von Sjeppensen. Sein Wappen ähnelte dem schwarzen Lotus, nur in bunten Farben. Die Sjeppensens fürchteten um ihren Reichtum und verschanzten sich in ihrer Burg in der Roten Sichel – am Donnerkessel, am Trollspiegel oder an der Adlerspitze? Jalani schrieb an Jucho: Was weiß er über das Wappen der schwarzen Lilie, stammt das Geschlecht aus dem Bornland, was ist mit den Sjeppensens – gibt es Nachfahren, wo lag und liegt ihr Stammsitz, was wurde aus ihrem Reichtum? Und hat sich zum Erwachen des Bornlandes etwas ergeben? In Juchos Privatarchiv fand Wassili außerdem einen Kontakt zur Nordlandbank, die ein Faible für „Risiko-Investitionen“ hat. Jalani hatte eine Idee für das Eschenholz: eine geschnitzte Schildkröte mit einem Ablativum, die sich jede Woche selbst auflädt.
+Die Spur führte zu Hamed bin Ismet, einem reichen Händler, der sich zwischen den Rübenkriegen und Atmaskots Zeit ein eigenes „bornisches Wappen“ geschaffen hatte – später Berater des Geschlechts von Sjeppensen. Sein Wappen ähnelte dem schwarzen Lotus, nur in bunten Farben. Die Sjeppensens fürchteten um ihren Reichtum und verschanzten sich in ihrer Burg in der [[rote-sichel|Roten Sichel]] – am Donnerkessel, am Trollspiegel oder an der Adlerspitze? Jalani schrieb an Jucho: Was weiß er über das Wappen der schwarzen Lilie, stammt das Geschlecht aus dem Bornland, was ist mit den Sjeppensens – gibt es Nachfahren, wo lag und liegt ihr Stammsitz, was wurde aus ihrem Reichtum? Und hat sich zum Erwachen des Bornlandes etwas ergeben? In Juchos Privatarchiv fand Wassili außerdem einen Kontakt zur Nordlandbank, die ein Faible für „Risiko-Investitionen“ hat. Jalani hatte eine Idee für das Eschenholz: eine geschnitzte Schildkröte mit einem Ablativum, die sich jede Woche selbst auflädt.
 
 Die Gefährten planten die Reise in die Rote Sichel, wollten Kämpfer und einen Reiseführer anheuern und Landkarten besorgen. Für die Begleiter der Trommel kauften sie Dankesgeschenke: Wein für die Spektabilität, Süßes für die Senne des Nordens und Schnaps für Hauptmann Timpski. Vor dem Inneren Rat stellten sie vor, wie die Trommel von der Garnison zur Akademie gelangen sollte: Reiter vor und hinter dem Wagen, auf dem Wagen die hochgestellten Begleiter. Timpski war noch nicht überzeugt und fragte, warum die Garnison nicht sicher genug sei. Wassili und die Spektabilität verwiesen auf die besonderen Anforderungen einer magischen Analyse.
 

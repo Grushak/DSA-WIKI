@@ -77,4 +77,9 @@ Wichtige Orte und systemische Ressourcen für die Kampagnenplanung:
 
 ## 🧭 Enthält
 - [[festum|🏙️ Festum]]
+- [[neu-wulzen|📍 Neu-Wulzen]]
+- [[rote-sichel|🤝 Die Rote Sichel (Das Blut der Gigantin)]]
+- [[wulzen|📍 Wulzen]]
+- [[firunen|🏙️ Firunen]]
+- [[bornwald|🌲 Bornwald]]
 <!-- nav:end -->

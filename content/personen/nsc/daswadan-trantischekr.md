@@ -43,7 +43,7 @@ Die Helden wurden von [[andrej-jennev|Andrej Jennev]] zu ihm geschickt, um bezü
 
 ## 2. Netzwerk & Beziehungen
 
-- **Kontakte:** [[andrej-jennev|Andrej Jennev]], [[magister-xandros|Magister Xandros]], [[elkman-timpski|Elman Timpski]]
+- **Kontakte:** [[andrej-jennev|Andrej Jennev]], [[magister-xandros|Magister Xandros]], [[elkman-timpski|Elkman Timpski]]
 
 ## 3. Interaktionen & Erkenntnisse der Gruppe
 
