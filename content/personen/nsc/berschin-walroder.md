@@ -16,7 +16,7 @@ draft: false
 
 | 🖼️ Bild | 📋 Datenblatt |
 |:-:|:--|
-| ![[personen-index.jpg\|300]] | ![[wappen-festum-stadt-2.png\|120]]<br><br>**I. Titel & Name:** Berschin Walroder<br><br>**II. Kurzname:** Berschin<br><br>**Kategorie:** [[krieger\|Krieger]]<br><br>**III. Aussehen:**<br><br>Brauner Wuschelkopf, schlaksig, eingefallene Schultern, chronische Augenringe. Seine Uniform ist sauber, aber sichtlich abgenutzt. Tinte an den Fingern.<br><br>**IV. Charakter / Verhalten:**<br><br>Überlasteter Logistiker, gehetzt, sucht Trost in Musik. Er ist die Sollbruchstelle der Festumer Stadtgarde. |
+| ![[berschin-walroder.jpg\|300]] | ![[wappen-festum-stadt-2.png\|120]]<br><br>**I. Titel & Name:** Berschin Walroder<br><br>**II. Kurzname:** Berschin<br><br>**Kategorie:** [[krieger\|Krieger]]<br><br>**III. Aussehen:**<br><br>Brauner Wuschelkopf, schlaksig, eingefallene Schultern, chronische Augenringe. Seine Uniform ist sauber, aber sichtlich abgenutzt. Tinte an den Fingern.<br><br>**IV. Charakter / Verhalten:**<br><br>Überlasteter Logistiker, gehetzt, sucht Trost in Musik. Er ist die Sollbruchstelle der Festumer Stadtgarde. |
 
 ### 📝 Weitere Details
 - **Position:** Adjutant der Festumer Stadtgarde
