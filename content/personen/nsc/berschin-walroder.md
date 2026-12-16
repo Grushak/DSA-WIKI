@@ -30,7 +30,10 @@ draft: false
 
 ## 3. Interaktionen & Erkenntnisse der Gruppe
 
-*Noch keine Beobachtungen der Gruppe festgehalten.*
+- Besuchte privat das Friedensfest im [[goblinsumpf|Sulak]].
+- Half den Helden mit vier Wachleuten bei der Suche in der [[kanalisation-festum|Kanalisation]], nachdem unter dem [[drachenbrunnen|Drachenbrunnen]] die Brücke eingestürzt war.
+- Kämpfte beim Überfall auf den Transport der [[thorwalertrommel|Thorwalertrommel]] an der Seite von Hauptmann [[elkman-timpski|Timpski]] und [[leudara-von-firunen|Leudara]] gegen die Hetfrau der Thorwaler.
+- Nachzulesen in [[was-bisher-geschah|Was bisher geschah]].
 
 ---
 
