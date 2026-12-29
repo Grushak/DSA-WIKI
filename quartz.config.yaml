@@ -171,9 +171,9 @@ plugins:
       mapFn: |
         (node) => { const n = { gegenstaende: "Gegenstände", personen: "Personen", helden: "Helden der Gruppe", kampagne: "Kampagne" }; if (node.isFolder && n[node.slugSegment]) node.displayName = n[node.slugSegment] }
       filterFn: |
-        (node) => node.name !== "assets" && node.slugSegment !== "assets" && node.name !== "content"
+        (node) => node.name !== "assets" && node.slugSegment !== "assets" && node.slugSegment !== "downloads" && node.name !== "content"
       sortFn: |
-        (a, b) => { const o = ["dere", "geschichte", "glaube", "personen", "organisationen", "gegenstaende", "monster", "magie", "regeln", "downloads"]; const ia = o.indexOf(a.slugSegment), ib = o.indexOf(b.slugSegment); if (ia !== -1 || ib !== -1) return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib); const k = ["adel", "geweihte-uebersicht", "magier", "haendler", "buerger", "krieger", "politiker", "unterwelt"]; const ka = k.indexOf(String(a.slugSegment).toLowerCase()), kb = k.indexOf(String(b.slugSegment).toLowerCase()); if (ka !== -1 || kb !== -1) return (ka === -1 ? 99 : ka) - (kb === -1 ? 99 : kb); if (a.isFolder !== b.isFolder) return a.isFolder ? -1 : 1; return a.displayName.localeCompare(b.displayName, undefined, { numeric: true, sensitivity: "base" }) }
+        (a, b) => { const o = ["dere", "geschichte", "glaube", "personen", "organisationen", "gegenstaende", "monster", "magie", "regeln"]; const ia = o.indexOf(a.slugSegment), ib = o.indexOf(b.slugSegment); if (ia !== -1 || ib !== -1) return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib); const k = ["adel", "geweihte-uebersicht", "magier", "haendler", "buerger", "krieger", "politiker", "unterwelt"]; const ka = k.indexOf(String(a.slugSegment).toLowerCase()), kb = k.indexOf(String(b.slugSegment).toLowerCase()); if (ka !== -1 || kb !== -1) return (ka === -1 ? 99 : ka) - (kb === -1 ? 99 : kb); if (a.isFolder !== b.isFolder) return a.isFolder ? -1 : 1; return a.displayName.localeCompare(b.displayName, undefined, { numeric: true, sensitivity: "base" }) }
     layout:
       position: left
       priority: 50
@@ -270,6 +270,7 @@ plugins:
         Avesmaps: https://avesmaps.de/
         RPGenerator (Namen): https://rpgenerator.net/
         elf.findet.org: https://elf.findet.org/
+        "⬇️ Kampf-Tracker (Download)": https://grushak.github.io/DSA-WIKI/downloads
     layout:
       position: right
       priority: 40
