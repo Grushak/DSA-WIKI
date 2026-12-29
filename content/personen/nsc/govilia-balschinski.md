@@ -23,7 +23,8 @@ draft: false
 
 ## 2. Netzwerk & Beziehungen
 
-*Noch keine Beziehungen festgehalten.*
+- **Kapitän:** [[atmaskot-blutsaeufer|Atmaskot Blutsäufer]]
+- **Mannschaftskameraden:** [[borzi-rossbutt|Borzi Rossbutt]], [[aki-palnotokison|Aki Palnotokison]], [[robanjin-gaikadi|Robanjin Gaikadi]]
 
 ## 3. Interaktionen & Erkenntnisse der Gruppe
 

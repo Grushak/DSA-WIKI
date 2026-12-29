@@ -23,7 +23,8 @@ draft: false
 
 ## 2. Netzwerk & Beziehungen
 
-*Noch keine Beziehungen festgehalten.*
+- **Kapitän:** [[atmaskot-blutsaeufer|Atmaskot Blutsäufer]]
+- **Mannschaftskameraden:** [[aki-palnotokison|Aki Palnotokison]], [[govilia-balschinski|Govilia Balschinski]], [[robanjin-gaikadi|Robanjin Gaikadi]]
 
 ## 3. Interaktionen & Erkenntnisse der Gruppe
 

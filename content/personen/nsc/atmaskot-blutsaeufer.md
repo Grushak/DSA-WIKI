@@ -27,11 +27,16 @@ draft: false
 ## 2. Netzwerk & Beziehungen
 
 - **Kontakte:** [[festum|Festum]] (als Angreifer), Thorwaler (als Anführer)
+- **Mannschaft:**
+  - [[borzi-rossbutt|Borzi Rossbutt]] – Goblin
+  - [[aki-palnotokison|Aki Palnotokison]] – Thorwaler, angeblich Werwolf
+  - [[govilia-balschinski|Govilia Balschinski]] – Norbardin
+  - [[robanjin-gaikadi|Robanjin Gaikadi]] – Maraskaner
 
 ## 3. Interaktionen & Erkenntnisse der Gruppe
 
 - Besetzte 925 BF die Speicherinsel; 928 BF (im Phex) wurde die Stadt von ihm befreit – daher der Festtag.
-- Die Trommel des Festes ist mit seiner Haut bespannt. Seine Mannschaft: Borzi Rossbutt, Aki Palnotokison, Govilia Balschinski, Robanjin Gaikadi.
+- Die Trommel des Festes ist mit seiner Haut bespannt. Seine Mannschaft: [[borzi-rossbutt|Borzi Rossbutt]], [[aki-palnotokison|Aki Palnotokison]], [[govilia-balschinski|Govilia Balschinski]], [[robanjin-gaikadi|Robanjin Gaikadi]].
 - Die Blutsäufer-Sippe besitzt vielleicht eine Hafentaverne in Thorwal.
 
 ---
