@@ -53,6 +53,16 @@ td:has(img[width="120"]) {
   & a {
     color: var(--secondary);
   }
+  // Überschrift „Downloads“ vor dem ersten Download-Link
+  & li:has(> a[href*="/downloads/"])::before {
+    content: "Downloads";
+    display: block;
+    font-family: var(--headerFont);
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--dark);
+    margin: 0.75rem 0 0.35rem 0;
+  }
 }
 // unten auf der Seite nur noch "Created with Quartz", keine doppelte Linkliste
 // (der untere Footer steht im Frame direkt hinter der rechten Seitenleiste)

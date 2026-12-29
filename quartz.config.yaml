@@ -270,7 +270,7 @@ plugins:
         Avesmaps: https://avesmaps.de/
         RPGenerator (Namen): https://rpgenerator.net/
         elf.findet.org: https://elf.findet.org/
-        "⬇️ Kampf-Tracker (Download)": https://grushak.github.io/DSA-WIKI/downloads
+        "⬇️ Kampf-Tracker": https://grushak.github.io/DSA-WIKI/downloads/
     layout:
       position: right
       priority: 40
