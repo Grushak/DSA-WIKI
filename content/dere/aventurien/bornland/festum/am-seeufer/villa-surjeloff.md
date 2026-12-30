@@ -30,6 +30,9 @@ Das beeindruckende Anwesen besticht durch seine majestätische, festumer Archite
 *   **Wohnsitz & Repräsentation:** Privater Rückzugsort für die Köpfe der Familie und Ort für exklusive Empfänge, bei denen sich Adlige, Gildenmagier und andere Handelsherren die Klinke in die Hand geben.
 *   **Informationsbörse:** Wer eine Einladung in die Villa erhält, bekommt Zugang zu den neuesten wirtschaftlichen und politischen Gerüchten des Nordens.
 
+## Bewohner
+- [[umerike-surjeloff|Umerike Surjeloff]] – Oberhaupt des Handelshauses Surjeloff
+
 ## Interaktionen & Erkenntnisse der Gruppe
 
 *Noch keine Beobachtungen der Gruppe festgehalten.*

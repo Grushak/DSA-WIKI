@@ -1,18 +1,9 @@
 ---
-title: Leudara Argentalis von Firunen
-type: Charakter
-status: Bekannt
-tags:
-  - dsa
-  - npc
-  - rondra
-  - firunen
-  - festum
-  - theaterritter
-aliases:
-  - Leudara
-  - Leudara von Firunen
-  - Knappin Leudara
+title: "Leudara Argentalis von Firunen"
+type: "Charakter"
+status: "Bekannt"
+tags: [dsa, npc, rondra, firunen, festum, theaterritter]
+aliases: ["Leudara", "Leudara von Firunen", "Knappin Leudara"]
 draft: false
 ---
 
@@ -20,11 +11,7 @@ draft: false
 
 | 🖼️ Bild | 📋 Datenblatt |
 |:-:|:--|
-| ![[leudara-von-firunen.jpg\|300]] | ![[wappen-festum-stadt-2.png\|120]]<br><br>**I. Titel & Name:** Leudara Argentalis von Firunen<br><br>**II. Kurzname:** Leudara<br><br>**Kategorie:** [[geweihte-uebersicht\|Geweihte]], [[krieger\|Krieger]]<br><br>**III. Aussehen:**<br><br>Ende 30 (*1001 BF), kräftiger, energischer Gang und feste Stimme. Ihr dichtes, dunkelblondes bis braunes Haar ist zu einem strengen, fest geflochtenen Zopf gebunden; ihre dunkelbraunen Augen blicken wachsam und nachdenklich. Sie trägt eine tadellos gepflegte Kettenrüstung unter dem Wappenrock der Rondrakirche.<br><br>**IV. Charakter / Verhalten:**<br><br>Im alltäglichen Umgang freundlich, bisweilen sogar zu trockenen Scherzen und einem Schmunzeln aufgelegt. Sobald ernste Themen aufkommen, fällt jede Leichtigkeit abrupt von ihr ab: Sie ist streng, gerecht, direkt und hat keinerlei Geduld für Feigheit, Dummheit oder Unbeherrschtheit. Sie liebt den fairen Wettstreit und spricht nur ungern über sich selbst. |
-
-**Göttin:** [[rondra|Rondra]]
-
-![[wappen-rondra.jpg|100]] ![[rondra-symbol.png|100]]
+| ![[leudara-von-firunen.jpg\|300]] | ![[wappen-festum-stadt-2.png\|120]]<br><br>**I. Titel & Name:** Leudara Argentalis von Firunen<br><br>**II. Kurzname:** Leudara<br><br>**III. Aussehen:**<br><br>Ende 30 (*1001 BF), kräftiger, energischer Gang und feste Stimme. Ihr dichtes, dunkelblondes bis braunes Haar ist zu einem strengen, fest geflochtenen Zopf gebunden; ihre dunkelbraunen Augen blicken wachsam und nachdenklich. Sie trägt eine tadellos gepflegte Kettenrüstung unter dem Wappenrock der Rondrakirche.<br><br>**IV. Charakter / Verhalten:**<br><br>Im alltäglichen Umgang freundlich, bisweilen sogar zu trockenen Scherzen und einem Schmunzeln aufgelegt. Sobald ernste Themen aufkommen, fällt jede Leichtigkeit abrupt von ihr ab: Sie ist streng, gerecht, direkt und hat keinerlei Geduld für Feigheit, Dummheit oder Unbeherrschtheit. Sie liebt den fairen Wettstreit und spricht nur ungern über sich selbst. |
 
 ## 1. Hintergrund & Biografie
 
@@ -48,10 +35,6 @@ draft: false
 
 ## 3. Interaktionen & Erkenntnisse der Gruppe
 
-- Wurde den Helden als Rondra-Knappin zugeteilt. „Feuchter Lehmboden in Geertjas Hütte“ – ein Hinweis auf ihre Vergangenheit?
-
----
-
-<!-- nav:start -->
-**Gehört zu:** [[nsc|Nichtspielercharaktere]]
-<!-- nav:end -->
+- Begleitete auf Bitte von [[gernot-von-halsingen|Gernot von Halsingen]] den Transport der [[thorwalertrommel|Thorwalertrommel]] und kämpfte Schulter an Schulter mit den Helden gegen die Thorwaler.
+- Rettete die Helden durch ihren Weiheeid über die gemeinsame Vorbereitung vor einer sofortigen Festnahme durch [[elkman-timpski|Timpski]].
+- Bat die Helden nach dem kühlen Freispruch um diskrete Nachforschungen zu ihrer Herkunft in [[firunen|Firunen]].

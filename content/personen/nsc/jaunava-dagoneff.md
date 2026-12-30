@@ -148,6 +148,8 @@ Das ist ein fantastischer Hebel für deine Spieler (besonders für Wassili und G
 - Wurde im Kampf gegen den Alchimisten in letzter Sekunde gerettet und schwer verletzt.
 - Begründete mit Wassili vor dem Inneren Rat die magische Untersuchung der Trommel.
 
+- Schickte die Helden, die sich für den Atmaskot-Umzug interessierten, zu [[magister-wippfluegler|Magister Wippflügler]], weil er sich am meisten in der Sache engagiert.
+
 ---
 
 <!-- nav:start -->

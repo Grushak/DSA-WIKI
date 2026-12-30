@@ -23,12 +23,13 @@ draft: false
 - **Position:** Zweite Bürgermeisterin (Der Enge Rat)
 - **Aufgaben:** Wahrung der Adelsinteressen und der bornländischen Tradition.
 - **Politische Stellung:** Führende Kraft der Patrioten.
+- **Verwandter:** [[pelikan-von-garlischgroetz|Pelikan von Garlischgrötz]] (Patrizier im Engen Rat)
 - **Feinde:** [[iwan-dunjakin|Iwan Dunjakin]]
 - **Restliche Infos:** Sie vertritt eine kompromisslose Linie gegen die politischen Veränderungen in Festum.
 
 ## 2. Netzwerk & Beziehungen
 
-- **Kontakte:** [[prishya-von-garlischgroetz|Pelikan von Garlischgrötz]], [[elkman-timpski|Elkman Timpski]]
+- **Kontakte:** [[pelikan-von-garlischgroetz|Pelikan von Garlischgrötz]], [[elkman-timpski|Elkman Timpski]]
 
 ## 3. Interaktionen & Erkenntnisse der Gruppe
 
